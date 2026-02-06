@@ -1,0 +1,36 @@
+/* SparkleBackground.css - animated sparkles for magical effect */
+.sparkle-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sparkle {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 60% 40%,
+    #fff7,
+    #7f5fff99 60%,
+    #32cafe33 100%
+  );
+  box-shadow: 0 0 12px 2px #7f5fff44, 0 0 24px 6px #32cafe22;
+  opacity: 0.7;
+  pointer-events: none;
+  will-change: opacity, transform;
+  animation: sparkle-shimmer 2.8s infinite linear;
+}
+
+@keyframes sparkle-shimmer {
+  0% {
+    filter: brightness(1.2) blur(0.5px);
+  }
+  50% {
+    filter: brightness(2.2) blur(1.2px);
+  }
+  100% {
+    filter: brightness(1.2) blur(0.5px);
+  }
+}

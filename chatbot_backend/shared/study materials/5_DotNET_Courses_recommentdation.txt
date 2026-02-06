@@ -1,0 +1,105 @@
+1. Udemy – Complete C# and .NET Developer Course (Mosh Hamedani)
+course_difficulty: Beginner to Intermediate
+
+Link:
+https://www.udemy.com/course/csharp-tutorial-for-beginners/
+
+Description:
+A structured and practical course teaching C# from scratch, including types, classes, interfaces, LINQ, async programming, file operations, error handling, and real-world application building. Ideal for learners who want strong fundamentals and hands-on exercises.
+
+Skill Tags:
+C# programming,
+OOP,
+interfaces,
+LINQ,
+asynchronous programming,
+collections,
+file handling,
+coding best practices.
+
+
+
+
+
+2. Microsoft Learn – ASP.NET Core Web Development Path
+course_difficulty: Intermediate
+
+Link:
+https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0
+
+Description:
+Covers modern web development using ASP.NET Core — MVC, Razor Pages, dependency injection, middleware, routing, REST API design, authentication, authorization, and deployment. Provides essential training to build scalable cloud-ready web APIs and apps.
+
+Skill Tags:
+ASP.NET Core,
+MVC,
+Razor Pages,
+REST APIs,
+dependency injection,
+auth & security,
+middleware,
+cloud deployment,
+web development patterns.
+
+
+
+
+
+3. YouTube – .NET & C# Full Course (freeCodeCamp)
+course_difficulty: Beginner
+
+Link:
+https://www.youtube.com/watch?v=GhQdlIFylQ8
+
+Description:
+A free full-length foundational C# + .NET course covering syntax, classes, collections, error handling, events, generics, LINQ, OOP principles, and basic project building. Great for beginners who want a free structured learning path.
+
+Skill Tags:
+C# basics,
+OOP,
+events & delegates,
+generics,
+collections,
+LINQ,
+error handling,
+hands-on coding.
+
+
+
+
+4. Coursera – C# Programming for Unity & .NET Development (University of Colorado)
+course_difficulty: Beginner
+
+Link:
+https://www.coursera.org/specializations/programming-unity-game-development
+
+Description:
+A beginner-friendly C# specialization covering the fundamentals of the language, object-oriented programming, problem solving, and script development. Though centered around Unity, the C# parts are highly useful for general .NET beginners.
+
+Skill Tags:
+C# fundamentals,
+OOP principles,
+problem solving,
+data structures,
+software logic,
+C# scripting.
+
+
+
+5. YouTube – ASP.NET Core Full Course (Nick Chapsas + Tim Corey + Others)
+course_difficulty: Intermediate
+
+Link:
+https://www.youtube.com/results?search_query=asp.net+core+full+course
+
+Description:
+A curated set of free YouTube full courses from top .NET educators. Covers everything from building APIs, MVC, dependency injection, EF Core, Auth, and deployment. Great for learners who prefer hands-on walkthroughs.
+
+Skill Tags:
+ASP.NET Core basics,
+MVC,
+API building,
+dependency injection,
+EF Core fundamentals,
+authentication,
+practical demos.

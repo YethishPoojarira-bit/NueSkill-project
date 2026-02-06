@@ -1,0 +1,114 @@
+
+.grid-container {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+.no-assignments {
+  text-align: center;
+  margin-top: 80px;
+  color: var(--mui-palette-text-secondary, #aaa);
+  font-size: 1.1rem;
+}
+
+
+.assignment-card {
+  background-color: #1c2230 !important;
+  color: #fff !important;
+  border-radius: 12px !important;
+  padding: 16px !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 250px;
+  outline: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.assignment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.assignment-card:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
+
+
+.assignment-card-content {
+  flex-grow: 1;
+}
+
+
+.assignment-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  align-items: center;
+  margin-bottom: 12px; 
+  margin-top: -4px; 
+}
+
+
+.assignment-chip {
+  background-color: #ff4500 !important;
+  color: #fff !important;
+  font-weight: 500 !important;
+  border-radius: 6px !important;
+  height: 22px !important;
+  font-size: 0.75rem !important;
+  padding: 0 6px !important;
+}
+
+
+
+.assignment-title {
+  font-weight: 600 !important;
+}
+
+
+.assignment-desc {
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin-top: 8px !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.start-button {
+  margin-top: 16px !important;
+  background-color: #2563eb !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+.start-button:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.start-button:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}

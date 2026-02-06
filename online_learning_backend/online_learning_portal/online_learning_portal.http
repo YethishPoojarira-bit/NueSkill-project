@@ -1,0 +1,6 @@
+  @online_learning_portal_HostAddress = http://localhost:5173
+
+GET {{online_learning_portal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

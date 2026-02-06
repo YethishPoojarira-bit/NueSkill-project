@@ -1,0 +1,51 @@
+1. Udemy – React – The Complete Guide (incl. Hooks, React Router, Redux)
+course_difficulty: Beginner
+Link: https://www.udemy.com/course/react-the-complete-guide-incl-redux/?couponCode=CP251118BG1
+Description: Covers React from scratch: components, JSX, state & props, hooks, routing with React Router, Redux, and even Next.js & server‑side rendering. Very project-oriented with real-world examples.
+Skill Tags: React basics, Hooks (useState, useEffect), React Router, Redux, state management, Next.js, TypeScript, component architecture
+
+
+
+
+2. Udemy – The Ultimate React Course 2025: React, Next.js, Redux & More
+course_difficulty: Advanced
+Link: https://www.udemy.com/course/the-ultimate-react-course
+
+Description: Very modern curriculum: build 10+ real-world apps, deeply explore advanced hooks, context API, Redux Toolkit, React Query, Next.js (with app router & Server Components) and performance optimizations. 
+Udemy
+
+Skill Tags: Next.js, React Query, Redux Toolkit, Context API, custom hooks, performance (useMemo, useCallback), authentication, component patterns
+
+
+
+
+3. Udemy – Modern React with Redux
+course_difficulty: Intermediate
+Link:https://www.udemy.com/course/react-redux
+
+Description: A very popular course by Stephen Grider. Teaches React alongside Redux, React Router, Hooks, and modern design patterns. 
+
+Skill Tags: Redux, React Router, state management, Context API, Hooks, design patterns
+
+
+
+
+4. Udemy – The Complete React Developer Course (with Hooks & Redux)
+course_difficulty: Beginner
+Link: https://www.udemy.com/course/react-2nd-edition/?couponCode=CP251118BG1
+
+Description: Build and launch real React apps: covers React fundamentals, Webpack, React Router, Redux, testing (Jest), and deployment. 
+
+Skill Tags: Webpack, React Router, Redux, Testing, Deployment, ES6+ JavaScript
+
+
+
+
+
+5. Udemy – React – The Complete Guide with React Hook Redux (Quick Course)
+course_difficulty: Beginner
+Link: https://www.udemy.com/course/complete-react-course-w-hooks-react-router-redux-usecontext/
+
+Description: Short but effective — covers React essentials like JSX, functional components, hooks, context, routing, and Redux. Good when you want a quick but practical intro. 
+
+Skill Tags: useState, useEffect, useContext, Redux, React Router, Firebase

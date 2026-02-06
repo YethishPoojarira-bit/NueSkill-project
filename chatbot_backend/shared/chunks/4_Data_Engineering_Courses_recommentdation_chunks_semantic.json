@@ -1,0 +1,223 @@
+[
+  {
+    "content": "1. IBM – Data Engineering Professional Certificate (Coursera)\n\ncourse_difficulty: Beginner to Intermediate\n\nLink:\nhttps://www.coursera.org/professional-certificates/ibm-data-engineer\n\nDescription:\nA complete data engineering track teaching SQL, NoSQL, ETL pipelines, data warehousing concepts, big data systems (Hadoop, Spark), and data pipeline orchestration. Learners build real projects using IBM tools along with open-source platforms. It includes hands-on practice with distributed computing, database design, and workflow automation.\n\nSkill Tags:\nSQL fundamentals,\nNoSQL databases,\nETL pipeline building,\nHadoop basics,\nApache Spark,\ndata warehouses,\ndistributed computing,\nworkflow automation,\ndata modeling,\nbig data engineering.\n",
+    "metadata": {
+      "chunk_id": "f4_Data_Engineering_Courses_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\4_Data_Engineering_Courses_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:13:49.278414Z",
+      "headings": [],
+      "links": [
+        "https://www.coursera.org/professional-certificates/ibm-data-engineer"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate",
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "Data Engineering",
+        "SQL",
+        "NoSQL",
+        "ETL",
+        "Hadoop",
+        "Apache Spark",
+        "Data Warehousing",
+        "Distributed Computing",
+        "Workflow Automation",
+        "Big Data"
+      ],
+      "summary": "1. IBM – Data Engineering Professional Certificate (Coursera)\n\ncourse_difficulty: Beginner to Intermediate\n\nLink:\nhttps://www.coursera.org/professional-certificates/ibm-data-engineer\n\nDescription:\nA complete data engineering track teaching SQL, NoSQL, ETL pipelines, data warehousing concepts, big da",
+      "word_count": 84,
+      "char_count": 738,
+      "course_title": "Beginner to Intermediate\n\nLink:\nhttps://www.coursera.org/professional-certificates/ibm-data-engineer\n\nDescription:\nA complete data engineering track teaching SQL, NoSQL, ETL pipelines, data warehousing concepts, big data systems (Hadoop, Spark), and data pipeline orchestration. Learners build real projects using IBM tools along with open-source platforms. It includes hands-on practice with distributed computing, database design, and workflow automation.\n\nSkill Tags:\nSQL fundamentals,\nNoSQL databases,\nETL pipeline building,\nHadoop basics,\nApache Spark,\ndata warehouses,\ndistributed computing,\nworkflow automation,\ndata modeling,\nbig data engineering.",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "IBM – Data Engineering Professional Certificate (Coursera)\n\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "2. Udacity – Data Engineering Nanodegree\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.udacity.com/course/data-engineer-nanodegree--nd027\n\nDescription:\nA project-heavy program exploring data modeling, cloud data lakes, ETL pipelines, Airflow orchestration, distributed file systems, real-time data streaming, and warehouse design. Learners build industry-grade pipelines using AWS (S3, Redshift), Apache Airflow, and Spark, gaining production-ready pipeline experience.\n\nSkill Tags:\ndata modeling,\ncloud data warehouses,\ndata lakes,\nAirflow orchestration,\nSpark ETL pipelines,\nAWS S3, Redshift,\ndistributed systems,\nbatch & streaming data,\nschema design,\nreal-time analytics.\n",
+    "metadata": {
+      "chunk_id": "f4_Data_Engineering_Courses_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\4_Data_Engineering_Courses_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:13:52.271719Z",
+      "headings": [],
+      "links": [
+        "https://www.udacity.com/course/data-engineer-nanodegree--nd027"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Data modeling",
+        "ETL pipelines",
+        "Airflow orchestration",
+        "AWS S3",
+        "Redshift",
+        "Spark",
+        "cloud data lakes",
+        "real-time data streaming",
+        "distributed systems",
+        "warehouse design."
+      ],
+      "summary": "2. Udacity – Data Engineering Nanodegree\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.udacity.com/course/data-engineer-nanodegree--nd027\n\nDescription:\nA project-heavy program exploring data modeling, cloud data lakes, ETL pipelines, Airflow orchestration, distributed file systems, real-time da",
+      "word_count": 76,
+      "char_count": 681,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.udacity.com/course/data-engineer-nanodegree--nd027\n\nDescription:\nA project-heavy program exploring data modeling, cloud data lakes, ETL pipelines, Airflow orchestration, distributed file systems, real-time data streaming, and warehouse design. Learners build industry-grade pipelines using AWS (S3, Redshift), Apache Airflow, and Spark, gaining production-ready pipeline experience.\n\nSkill Tags:\ndata modeling,\ncloud data warehouses,\ndata lakes,\nAirflow orchestration,\nSpark ETL pipelines,\nAWS S3, Redshift,\ndistributed systems,\nbatch & streaming data,\nschema design,\nreal-time analytics.",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "Udacity – Data Engineering Nanodegree\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "3. Coursera – Data Engineering on Google Cloud\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.coursera.org/specializations/gcp-data-engineering\n\nDescription:\nThis specialization covers end-to-end data engineering workflows on Google Cloud. Topics include designing data pipelines, building streaming systems with Dataflow, managing pub/sub messaging, using BigQuery for analytics, and deploying ML models at scale. Strong focus on distributed ETL, orchestration, and modern cloud architecture.\n\nSkill Tags:\nGoogle Cloud Dataflow,\nPub/Sub streaming,\nBigQuery analytics,\nData ingestion pipelines,\nreal-time data processing,\ndistributed architecture,\ncloud ETL,\ndata warehousing,\nmachine learning deployment basics.\n",
+    "metadata": {
+      "chunk_id": "f4_Data_Engineering_Courses_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\4_Data_Engineering_Courses_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:13:54.338081Z",
+      "headings": [],
+      "links": [
+        "https://www.coursera.org/specializations/gcp-data-engineering"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Google Cloud Dataflow",
+        "Pub/Sub streaming",
+        "BigQuery analytics",
+        "data ingestion pipelines",
+        "real-time data processing",
+        "distributed architecture",
+        "cloud ETL",
+        "data warehousing",
+        "machine learning deployment",
+        "orchestration."
+      ],
+      "summary": "3. Coursera – Data Engineering on Google Cloud\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.coursera.org/specializations/gcp-data-engineering\n\nDescription:\nThis specialization covers end-to-end data engineering workflows on Google Cloud. Topics include designing data pipelines, building stream",
+      "word_count": 81,
+      "char_count": 717,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.coursera.org/specializations/gcp-data-engineering\n\nDescription:\nThis specialization covers end-to-end data engineering workflows on Google Cloud. Topics include designing data pipelines, building streaming systems with Dataflow, managing pub/sub messaging, using BigQuery for analytics, and deploying ML models at scale. Strong focus on distributed ETL, orchestration, and modern cloud architecture.\n\nSkill Tags:\nGoogle Cloud Dataflow,\nPub/Sub streaming,\nBigQuery analytics,\nData ingestion pipelines,\nreal-time data processing,\ndistributed architecture,\ncloud ETL,\ndata warehousing,\nmachine learning deployment basics.",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "Coursera – Data Engineering on Google Cloud\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "4. DataCamp – Data Engineer Career Track\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.datacamp.com/tracks/data-engineer\n\nDescription:\nA practical, hands-on training program that covers Python, SQL, PostgreSQL, data ingestion, ETL frameworks, data modeling, pipelines, and cloud fundamentals. Includes modules on Shell scripting, Airflow, AWS, and Spark, with guided projects to build real-world pipelines.\n\nSkill Tags:\nPython for pipelines,\nSQL & PostgreSQL,\ndata ingestion,\ndata modeling,\nETL pipelines,\nAirflow basics,\ncloud engineering,\nSpark for big data,\nshell scripting,\npipeline automation.\n",
+    "metadata": {
+      "chunk_id": "f4_Data_Engineering_Courses_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\4_Data_Engineering_Courses_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:13:56.563760Z",
+      "headings": [],
+      "links": [
+        "https://www.datacamp.com/tracks/data-engineer"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Python",
+        "SQL",
+        "PostgreSQL",
+        "ETL frameworks",
+        "data modeling",
+        "Airflow",
+        "AWS",
+        "Spark",
+        "data ingestion",
+        "shell scripting"
+      ],
+      "summary": "4. DataCamp – Data Engineer Career Track\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.datacamp.com/tracks/data-engineer\n\nDescription:\nA practical, hands-on training program that covers Python, SQL, PostgreSQL, data ingestion, ETL frameworks, data modeling, pipelines, and cloud fundamentals. In",
+      "word_count": 74,
+      "char_count": 604,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.datacamp.com/tracks/data-engineer\n\nDescription:\nA practical, hands-on training program that covers Python, SQL, PostgreSQL, data ingestion, ETL frameworks, data modeling, pipelines, and cloud fundamentals. Includes modules on Shell scripting, Airflow, AWS, and Spark, with guided projects to build real-world pipelines.\n\nSkill Tags:\nPython for pipelines,\nSQL & PostgreSQL,\ndata ingestion,\ndata modeling,\nETL pipelines,\nAirflow basics,\ncloud engineering,\nSpark for big data,\nshell scripting,\npipeline automation.",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "DataCamp – Data Engineer Career Track\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "5. YouTube – Data Engineering Full Course (Simplilearn)\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=nyL46pc1VqI&utm_source\n\nDescription:\nA full video course covering data engineering concepts including data pipeline design, ETL workflows, data lakes vs. data warehouses, batch vs. streaming, Hadoop ecosystem, Apache Spark, Kafka, and cloud architec­ture. Perfect for learners wanting a long-format free introduction.\n\nSkill Tags:\ndata pipeline basics,\nETL concepts,\ndata lakes,\ndata warehouses,\nHadoop,\nSpark,\nKafka basics,\nbatch vs. streaming,\ncloud data architecture,\ndistributed processing.\n",
+    "metadata": {
+      "chunk_id": "f4_Data_Engineering_Courses_recommentdation_txt_chunk_5",
+      "source_file": ".\\study materials\\4_Data_Engineering_Courses_recommentdation.txt",
+      "chunk_index": 5,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:13:58.469749Z",
+      "headings": [],
+      "links": [
+        "https://www.youtube.com/watch?v=nyL46pc1VqI&utm_source"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "data engineering",
+        "ETL workflows",
+        "data lakes",
+        "data warehouses",
+        "Hadoop",
+        "Apache Spark",
+        "Kafka",
+        "batch processing",
+        "streaming data",
+        "cloud architecture"
+      ],
+      "summary": "5. YouTube – Data Engineering Full Course (Simplilearn)\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=nyL46pc1VqI&utm_source\n\nDescription:\nA full video course covering data engineering concepts including data pipeline design, ETL workflows, data lakes vs. data warehouses, batch ",
+      "word_count": 74,
+      "char_count": 618,
+      "course_title": "Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=nyL46pc1VqI&utm_source\n\nDescription:\nA full video course covering data engineering concepts including data pipeline design, ETL workflows, data lakes vs. data warehouses, batch vs. streaming, Hadoop ecosystem, Apache Spark, Kafka, and cloud architec­ture. Perfect for learners wanting a long-format free introduction.\n\nSkill Tags:\ndata pipeline basics,\nETL concepts,\ndata lakes,\ndata warehouses,\nHadoop,\nSpark,\nKafka basics,\nbatch vs. streaming,\ncloud data architecture,\ndistributed processing.",
+      "course_type": "individual_course",
+      "course_number": "5",
+      "course_institution": "YouTube – Data Engineering Full Course (Simplilearn)\ncourse_difficulty"
+    }
+  }
+]

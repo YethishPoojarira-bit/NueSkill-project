@@ -1,0 +1,170 @@
+[
+  {
+    "content": "1. Machine Learning Machine Learning focuses on building systems that learn from data and make predictions. These courses cover fundamental concepts, practical implementations, and advanced techniques. **Google Machine Learning Crash Course** - **Link**: https://developers.google.com/machine-learning/crash-course - **Description**: A practical introduction to supervised and unsupervised learning, model evaluation, and TensorFlow basics. Includes hands-on labs and real-world case studies. - **Key Topics**: Supervised learning, unsupervised learning, model training, feature engineering, TensorFlow basics. **scikit-learn Official Tutorial** - **Link**: https://scikit-learn.org/1.4/tutorial/basic/tutorial.html - **Description**: Hands-on tutorial for building ML models with scikit-learn. Covers data preprocessing, model training, cross-validation, and hyperparameter tuning. - **Key Topics**: Data preprocessing, classification, regression, clustering, model evaluation, pipelines. **Andrew Ng – Machine Learning Specialization** - **Link**: https://www.coursera.org/specializations/machine-learning-introduction - **Description**: Comprehensive course covering linear regression, neural networks, SVMs, and ML workflows. Combines theory with practical assignments. - **Key Topics**: Linear regression, logistic regression, neural networks, clustering, anomaly detection, ML workflows. **Stanford CS229 Lectures (Andrew Ng)** - **Link**: https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU - **Description**: Advanced ML topics including SVMs, kernel methods, generative models, and reinforcement learning. Emphasizes mathematical rigor. - **Key Topics**: SVM optimization, kernel methods, neural networks, deep learning, reinforcement learning. 2. DevOps DevOps integrates software development and IT operations to deliver high-quality software continuously. These courses cover essential tools and practices. **TechWorld with Nana – DevOps Roadmaps** - **Link**: https://www.youtube.com/playlist?list=PLy7NrYWoggjxWelYwfEPe7YU-DKGFugtt - **Description**: Comprehensive roadmap for DevOps engineers. Covers Git, CI/CD, Docker, Kubernetes, Terraform, and Ansible with practical demos. - **Key Topics**: CI/CD pipelines, Docker, Kubernetes, Terraform, Ansible, monitoring. **freeCodeCamp – DevOps Playlist** - **Link**: https://www.youtube.com/playlist?list=PLWKjhJtqVAbkzvvpY12KkfiIGso9A_Ixs - **Description**: Tutorials on Jenkins, Docker, Kubernetes, and Terraform. Project-based learning with real-world scenarios. - **Key Topics**: Jenkins pipelines, Docker Compose, Kubernetes deployments, Terraform automation. **Docker – Official Tutorial** - **Link**: https://docs.docker.com/get-started/ - **Description**: Authoritative guide to containerization. Covers Docker basics, image creation, networking, and production deployment. - **Key Topics**: Dockerfiles, container networking, multi-stage builds, security scanning. **Kubernetes Basics – Official** - **Link**: https://kubernetes.io/docs/tutorials/kubernetes-basics/ - **Description**: Core Kubernetes concepts like Pods, Deployments, and Services. Includes interactive scenarios for deploying and scaling applications. - **Key Topics**: Pod architecture, scaling, rolling updates, ConfigMaps, Secrets. 3. .NET (C#, ASP.NET Core, EF Core) .NET is Microsoft's comprehensive framework for building modern applications across web, mobile, desktop, and cloud platforms. These courses cover C# programming, ASP.NET Core web development, and Entity Framework Core for data access. **Microsoft Learn – ASP.NET Core Web Apps Path** - **Link**: https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/ - **Description**: Official learning path for ASP.NET Core web application development. Covers building MVC applications, Razor Pages, dependency injection, middleware, authentication, and API development. - **Key Topics**: MVC pattern, Razor Pages, dependency injection, middleware, routing, authentication, Entity Framework Core. **C# Full Course (freeCodeCamp)** - **Link**: https://www.youtube.com/watch?v=GhQdlIFylQ8 - **Description**: Comprehensive C# course covering syntax, data types, control structures, OOP principles, LINQ, async/await, and exception handling. Includes coding examples and exercises. - **Key Topics**: C# fundamentals, object-oriented programming, LINQ queries, async programming, exception handling, generics. **.NET 8 Web API Full Course** - **Link**: https://www.youtube.com/watch?v=b8fFRX0T38M - **Description**: Focuses on",
+    "metadata": {
+      "chunk_id": "course_recommendation_txt_chunk_1",
+      "source_file": "course_recommendation.txt",
+      "chunk_index": 1,
+      "total_chunks": 5,
+      "timestamp": "2025-11-13T20:12:12.849139Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/",
+        "https://www.youtube.com/playlist?list=PLWKjhJtqVAbkzvvpY12KkfiIGso9A_Ixs",
+        "https://developers.google.com/machine-learning/crash-course",
+        "https://docs.docker.com/get-started/",
+        "https://www.coursera.org/specializations/machine-learning-introduction",
+        "https://www.youtube.com/watch?v=GhQdlIFylQ8",
+        "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+        "https://www.youtube.com/playlist?list=PLy7NrYWoggjxWelYwfEPe7YU-DKGFugtt",
+        "https://scikit-learn.org/1.4/tutorial/basic/tutorial.html",
+        "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+        "https://www.youtube.com/watch?v=b8fFRX0T38M"
+      ],
+      "markdown_links": [],
+      "keywords": [
+        "Entity Framework Core",
+        "Covers Git",
+        "Key Topics",
+        "Pods",
+        "Full Course",
+        "Ansible",
+        "Microsoft",
+        "Andrew Ng",
+        "Kubernetes Basics",
+        "Tutorials"
+      ],
+      "summary": "1. Machine Learning Machine Learning focuses on building systems that learn from data and make predictions. These courses cover fundamental concepts, practical implementations, and advanced techniques.",
+      "word_count": 487,
+      "char_count": 4551
+    }
+  },
+  {
+    "content": "Entity Framework Core. **C# Full Course (freeCodeCamp)** - **Link**: https://www.youtube.com/watch?v=GhQdlIFylQ8 - **Description**: Comprehensive C# course covering syntax, data types, control structures, OOP principles, LINQ, async/await, and exception handling. Includes coding examples and exercises. - **Key Topics**: C# fundamentals, object-oriented programming, LINQ queries, async programming, exception handling, generics. **.NET 8 Web API Full Course** - **Link**: https://www.youtube.com/watch?v=b8fFRX0T38M - **Description**: Focuses on building RESTful Web APIs using .NET 8. Covers API architecture, controllers, HTTP methods, JWT authentication, Entity Framework Core, and Swagger documentation. - **Key Topics**: REST API principles, controller actions, JWT authentication, Entity Framework Core, repository pattern, Swagger/OpenAPI. **EF Core Documentation** - **Link**: https://learn.microsoft.com/en-us/ef/core/ - **Description**: Official documentation for Entity Framework Core. Covers database context configuration, entity modeling, relationships, migrations, LINQ querying, and performance optimization. - **Key Topics**: DbContext configuration, entity modeling, migrations, LINQ queries, tracking vs no-tracking, transactions. 4. AI Fundamentals AI fundamentals cover the basic concepts, techniques, and applications of AI across various domains. These courses provide foundational knowledge essential for working with modern AI technologies and services. **AI-900 Azure AI Fundamentals** - **Link**: https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/ - **Description**: Introduction to AI concepts and Azure AI services. Covers machine learning, computer vision, natural language processing, and responsible AI principles. - **Key Topics**: AI workload types, machine learning basics, computer vision services, natural language processing, Azure Cognitive Services. **Microsoft AI for Beginners** - **Link**: https://microsoft.github.io/AI-For-Beginners/ - **Description**: Structured 12-week program covering AI theory and practical applications. Explores symbolic AI, neural networks, computer vision, NLP, and genetic algorithms. - **Key Topics**: AI history, symbolic AI vs machine learning, neural network architecture, computer vision techniques, NLP fundamentals. **AI for Everyone (Andrew Ng)** - **Link**: https://www.coursera.org/learn/ai-for-everyone - **Description**: Demystifies AI for non-technical audiences. Covers AI capabilities, project structuring, business opportunities, and AI team collaboration. - **Key Topics**: AI capabilities and limitations, AI project workflow, business use cases for AI, AI transformation strategy. 5. Data Engineering Data Engineering focuses on building systems and infrastructure for collecting, storing, and analyzing data at scale. These courses cover modern data engineering tools, techniques, and best practices used in production environments. **Data Engineering Zoomcamp (GitHub)** - **Link**: https://github.com/DataTalksClub/data-engineering-zoomcamp - **Description**: Intensive, project-based program covering the complete data engineering lifecycle. Teaches ETL/ELT patterns, data warehousing, Apache Airflow, Apache Spark, and analytics engineering. - **Key Topics**: ETL vs ELT pipelines, data warehousing concepts, Apache Airflow DAGs, Apache Spark transformations, stream processing with Kafka. **DE Zoomcamp YouTube Playlist** - **Link**: https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb - **Description**: Accompanies the Data Engineering Zoomcamp, providing video lectures for all course modules. Covers Airflow, dbt, BigQuery, Kafka, and Terraform. - **Key Topics**: Airflow task orchestration, dbt transformations, BigQuery optimization, Kafka producers and consumers, Terraform resource management. **Google Cloud – Professional Data Engineer Learning Path** - **Link**: https://cloud.google.com/learn/training/data-engineering-and-analytics - **Description**: Official Professional Data Engineer learning path from Google Cloud. Covers designing and operationalizing data processing systems, machine learning models, and solution quality. - **Key Topics**: BigQuery architecture, Dataflow pipeline development, Pub/Sub messaging patterns, Dataproc cluster management, data lake",
+    "metadata": {
+      "chunk_id": "course_recommendation_txt_chunk_2",
+      "source_file": "course_recommendation.txt",
+      "chunk_index": 2,
+      "total_chunks": 5,
+      "timestamp": "2025-11-13T20:12:12.850142Z",
+      "headings": [],
+      "links": [
+        "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+        "https://microsoft.github.io/AI-For-Beginners/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+        "https://www.youtube.com/watch?v=GhQdlIFylQ8",
+        "https://www.coursera.org/learn/ai-for-everyone",
+        "https://www.youtube.com/playlist?list=PL3MmuxUbc_hJed7dXYoJw8DoCuVHhGEQb",
+        "https://learn.microsoft.com/en-us/ef/core/",
+        "https://cloud.google.com/learn/training/data-engineering-and-analytics",
+        "https://www.youtube.com/watch?v=b8fFRX0T38M"
+      ],
+      "markdown_links": [],
+      "keywords": [
+        "Entity Framework Core",
+        "Key Topics",
+        "Structured",
+        "Microsoft",
+        "Azure Cognitive Services",
+        "Andrew Ng",
+        "Covers",
+        "Apache Spark",
+        "Accompanies",
+        "Teaches"
+      ],
+      "summary": "Entity Framework Core. **C# Full Course (freeCodeCamp)** - **Link**: https://www.youtube.com/watch?v=GhQdlIFylQ8 - **Description**: Comprehensive C# course covering syntax, data types, control structures, OOP principles, LINQ, async/await, and exception handling. Includes coding examples and exercis",
+      "word_count": 487,
+      "char_count": 4334
+    }
+  },
+  {
+    "content": "BigQuery optimization, Kafka producers and consumers, Terraform resource management. **Google Cloud – Professional Data Engineer Learning Path** - **Link**: https://cloud.google.com/learn/training/data-engineering-and-analytics - **Description**: Official Professional Data Engineer learning path from Google Cloud. Covers designing and operationalizing data processing systems, machine learning models, and solution quality. - **Key Topics**: BigQuery architecture, Dataflow pipeline development, Pub/Sub messaging patterns, Dataproc cluster management, data lake design. **Coursera – Preparing for Google Cloud Professional Data Engineer** - **Link**: https://www.coursera.org/professional-certificates/gcp-data-engineering - **Description**: Comprehensive preparation for the Professional Data Engineer certification. Covers data engineering on Google Cloud, from basics to advanced topics. - **Key Topics**: GCP data services overview, BigQuery ML, Vertex AI integration, data pipeline patterns, data governance. 6. Azure Cloud Azure is Microsoft's comprehensive cloud computing platform offering infrastructure, platform, and software services. These courses cover Azure fundamentals essential for cloud computing and Azure certification. **AZ-900 Azure Fundamentals** - **Link**: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/ - **Description**: Comprehensive coverage of core Azure concepts and services. Covers cloud computing concepts, Azure architectural components, core Azure services, and governance. - **Key Topics**: Cloud computing models, Azure global infrastructure, virtual machines, App Services, Azure Storage types, virtual networking. **AZ-900 Course (Official)** - **Link**: https://learn.microsoft.com/en-us/training/courses/az-900t00 - **Description**: Official AZ-900 instructor-led course. Covers Azure portal navigation, resource management, compute options, networking services, storage solutions, and governance features. - **Key Topics**: Azure portal and CLI, resource organization, compute service selection, networking architecture, storage account configuration. 7. React React is a popular JavaScript library for building user interfaces, particularly single-page applications. These courses cover React fundamentals, modern patterns, and best practices for front-end development. **React Official Docs – Learn** - **Link**: https://react.dev/learn - **Description**: Official React documentation covering components, JSX syntax, props, state management, hooks, and component lifecycle. Includes interactive examples and best practices. - **Key Topics**: Component architecture, JSX syntax and expressions, props and prop drilling, state management with useState, side effects with useEffect. **freeCodeCamp React Full Course** - **Link**: https://www.youtube.com/watch?v=bMknfKXIFA8 - **Description**: Comprehensive React course covering hooks, state management, React Router, API integration, form handling, and performance optimization. Includes building multiple projects. - **Key Topics**: React hooks deep dive, state management strategies, React Router navigation, API calls and data fetching, async operations. **Traversy Media – React Crash Course** - **Link**: https://www.youtube.com/watch?v=w7ejDZ8SWv8 - **Description**: Fast-paced introduction to React fundamentals by building a real project. Covers components, props, state, events, and hooks. - **Key Topics**: Component creation, props passing, state management basics, event handlers, useState and useEffect hooks. 8. Networking Networking fundamentals are essential for understanding how computers communicate and how data travels across networks. These courses cover networking concepts, protocols, and troubleshooting essential for IT professionals and developers. **FreeCodeCamp – Computer Networking Full Course** - **Link**: https://www.youtube.com/watch?v=qiQR5rTSshw - **Description**: In-depth coverage of networking fundamentals and advanced concepts. Explains the OSI model, TCP/IP suite, IP addressing, routing protocols, and network security. - **Key Topics**: OSI model layers, TCP/IP protocol stack, IPv4 and IPv6 addressing, subnetting and CIDR, routing protocols and algorithms. **OSI Model Deep",
+    "metadata": {
+      "chunk_id": "course_recommendation_txt_chunk_3",
+      "source_file": "course_recommendation.txt",
+      "chunk_index": 3,
+      "total_chunks": 5,
+      "timestamp": "2025-11-13T20:12:12.850142Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/courses/az-900t00",
+        "https://www.youtube.com/watch?v=w7ejDZ8SWv8",
+        "https://www.coursera.org/professional-certificates/gcp-data-engineering",
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+        "https://www.youtube.com/watch?v=bMknfKXIFA8",
+        "https://react.dev/learn",
+        "https://cloud.google.com/learn/training/data-engineering-and-analytics",
+        "https://www.youtube.com/watch?v=qiQR5rTSshw"
+      ],
+      "markdown_links": [],
+      "keywords": [
+        "Fast",
+        "Azure Cloud Azure",
+        "Key Topics",
+        "Cloud",
+        "Microsoft",
+        "Component",
+        "React Full Course",
+        "React Crash Course",
+        "Course",
+        "Covers"
+      ],
+      "summary": "BigQuery optimization, Kafka producers and consumers, Terraform resource management. **Google Cloud – Professional Data Engineer Learning Path** - **Link**: https://cloud.google.com/learn/training/data-engineering-and-analytics - **Description**: Official Professional Data Engineer learning path fro",
+      "word_count": 487,
+      "char_count": 4252
+    }
+  },
+  {
+    "content": "for IT professionals and developers. **FreeCodeCamp – Computer Networking Full Course** - **Link**: https://www.youtube.com/watch?v=qiQR5rTSshw - **Description**: In-depth coverage of networking fundamentals and advanced concepts. Explains the OSI model, TCP/IP suite, IP addressing, routing protocols, and network security. - **Key Topics**: OSI model layers, TCP/IP protocol stack, IPv4 and IPv6 addressing, subnetting and CIDR, routing protocols and algorithms. **OSI Model Deep Dive** - **Link**: https://www.youtube.com/watch?v=IPvYjXCsTg8 - **Description**: Detailed explanation of the OSI model and its seven layers. Breaks down functions, protocols, and data encapsulation at each layer. - **Key Topics**: OSI layer functions, protocol data units, encapsulation and de-encapsulation, layer interactions, protocol examples per layer. **Practical Networking – YouTube Channel** - **Link**: https://www.youtube.com/c/PracticalNetworking - **Description**: Extensive tutorials on networking concepts with a focus on practical applications. Covers subnetting, VLAN configuration, NAT, DNS, DHCP, routing, and troubleshooting. - **Key Topics**: Subnetting calculations and shortcuts, VLAN design and implementation, trunking protocols, NAT and PAT configuration, DNS resolution process. 9. Angular Angular is a comprehensive TypeScript-based framework for building dynamic web applications. These courses cover Angular fundamentals, modern features, and best practices for enterprise-scale application development. **Angular Official – Getting Started** - **Link**: https://angular.io/start - **Description**: Authoritative introduction to Angular. Covers components, templates, dependency injection, data binding, directives, and services. Builds a simple e-commerce application. - **Key Topics**: Component architecture, template syntax, property and event binding, structural directives (ngIf, ngFor), dependency injection. **Angular.dev Tutorials** - **Link**: https://angular.dev/tutorials - **Description**: Comprehensive tutorials covering the latest Angular features and patterns. Explores Angular Signals, standalone components, improved API design, and Reactive Forms. - **Key Topics**: Angular Signals for reactivity, standalone components, modern component APIs, lazy loading strategies, HttpClient interceptors. **freeCodeCamp – Angular for Beginners** - **Link**: https://www.freecodecamp.org/news/angular-for-beginners-course/ - **Description**: Structured introduction to Angular development. Covers TypeScript fundamentals, Angular CLI, component communication, services, routing, and HTTP services. - **Key Topics**: TypeScript basics for Angular, Angular CLI commands, component creation, parent-child communication, services and DI. **Traversy Media – Angular Crash Course** - **Link**: https://www.youtube.com/watch?v=3qBXWUpoPHo - **Description**: Fast-paced introduction to Angular by building a task management application. Covers components, data binding, services, routing, and HTTP requests. - **Key Topics**: Angular CLI setup, component basics, data binding, event handling, services for data management, routing setup. **Conclusion** This comprehensive collection of learning resources provides pathways for mastering multiple technology domains. Each resource has been carefully selected based on quality, comprehensiveness, and practical applicability. Whether you're beginning your learning journey or advancing your expertise, these courses offer structured paths with hands-on experience, industry best practices, and real-world application scenarios. The detailed descriptions help you select resources matching your learning style, current skill level, and career objectives.",
+    "metadata": {
+      "chunk_id": "course_recommendation_txt_chunk_4",
+      "source_file": "course_recommendation.txt",
+      "chunk_index": 4,
+      "total_chunks": 5,
+      "timestamp": "2025-11-13T20:12:12.851140Z",
+      "headings": [],
+      "links": [
+        "https://www.youtube.com/watch?v=3qBXWUpoPHo",
+        "https://www.youtube.com/watch?v=IPvYjXCsTg8",
+        "https://angular.dev/tutorials",
+        "https://www.youtube.com/c/PracticalNetworking",
+        "https://angular.io/start",
+        "https://www.youtube.com/watch?v=qiQR5rTSshw",
+        "https://www.freecodecamp.org/news/angular-for-beginners-course/"
+      ],
+      "markdown_links": [],
+      "keywords": [
+        "Fast",
+        "Key Topics",
+        "Structured",
+        "Builds",
+        "Detailed",
+        "Angular Official",
+        "Component",
+        "Tutorials",
+        "Covers",
+        "This"
+      ],
+      "summary": "for IT professionals and developers. **FreeCodeCamp – Computer Networking Full Course** - **Link**: https://www.youtube.com/watch?v=qiQR5rTSshw - **Description**: In-depth coverage of networking fundamentals and advanced concepts. Explains the OSI model, TCP/IP suite, IP addressing, routing protocol",
+      "word_count": 433,
+      "char_count": 3714
+    }
+  },
+  {
+    "content": "current skill level, and career objectives.",
+    "metadata": {
+      "chunk_id": "course_recommendation_txt_chunk_5",
+      "source_file": "course_recommendation.txt",
+      "chunk_index": 5,
+      "total_chunks": 5,
+      "timestamp": "2025-11-13T20:12:12.852140Z",
+      "headings": [],
+      "links": [],
+      "markdown_links": [],
+      "keywords": [],
+      "summary": "current skill level, and career objectives..",
+      "word_count": 6,
+      "char_count": 43
+    }
+  }
+]

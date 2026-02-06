@@ -1,0 +1,34 @@
+.github-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+}
+
+.github-label {
+  margin-bottom: 2px;
+  text-align: left;
+  display: block;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.github-input {
+  background-color: #2a2a3d !important;
+  border-radius: 8px !important;
+  margin-bottom: 16px !important;
+}
+
+.github-input input {
+  color: white !important;
+}
+
+.github-notes {
+  border: 1px solid #555 !important;
+  background-color: #2a2a3d !important;
+  border-radius: 8px !important;
+}
+
+.github-notes textarea {
+  color: white !important;
+}

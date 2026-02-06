@@ -1,0 +1,208 @@
+.app-bar {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1200;
+  background: rgba(10, 17, 40, 0.85) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease, height 0.3s ease;
+}
+ 
+.app-bar.scrolled {
+  background: rgba(8, 16, 36, 0.92) !important;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.6);
+}
+ 
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  min-height: 64px;
+  transition: all 0.3s ease;
+}
+ 
+.app-bar.scrolled .toolbar {
+  min-height: 56px;
+  padding: 0 1.5rem;
+}
+ 
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+ 
+.logo-image-active {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.3s ease, width 0.3s ease, height 0.3s ease;
+}
+ 
+.app-bar.scrolled .logo-image-active {
+  width: 42px;
+  height: 42px;
+}
+ 
+.logo-image-active:hover {
+  transform: scale(1.08);
+}
+ 
+.logo-image-inactive {
+  width: 48px;
+  height: 48px;
+  opacity: 0.4;
+  pointer-events: none;
+}
+ 
+.title-active {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease, font-size 0.3s ease;
+}
+ 
+.app-bar.scrolled .title-active {
+  font-size: 1.15rem;
+}
+ 
+.title-active:hover {
+  color: #ff4d00;
+}
+ 
+.title-inactive {
+  color: #aaaaaa;
+  font-weight: 700;
+  font-size: 1.25rem;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+ 
+.nav-buttons-box {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+ 
+.nav-button-active,
+.nav-button-inactive {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  transition: all 0.25s ease-in-out !important;
+}
+ 
+.nav-button-active:hover {
+  color: #ff4d00 !important;
+  background-color: rgba(255, 77, 0, 0.1) !important;
+}
+ 
+.nav-button-active.active {
+  border-bottom: 2px solid #ff4d00 !important;
+  border-radius: 0 !important;
+  color: #ff4d00 !important;
+}
+ 
+.nav-button-inactive {
+  color: #999999 !important;
+  opacity: 0.5;
+  cursor: not-allowed !important;
+  pointer-events: none;
+}
+ 
+.user-profile-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+ 
+.notification-bell {
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+ 
+.notification-bell:hover {
+  transform: scale(1.15);
+  color: #ff4d00;
+}
+ 
+.header-disabled {
+  pointer-events: none !important;
+  opacity: 0.65 !important;
+  filter: grayscale(15%) brightness(0.85);
+  cursor: not-allowed !important;
+  transition: all 0.3s ease-in-out;
+  user-select: none !important;
+}
+ 
+.header-disabled * {
+  pointer-events: none !important;
+  cursor: not-allowed !important;
+}
+ 
+@media (max-width: 1024px) {
+  .toolbar {
+    padding: 0 1.5rem;
+  }
+ 
+  .nav-buttons-box {
+    gap: 1rem;
+  }
+ 
+  .nav-button-active {
+    font-size: 0.95rem !important;
+  }
+ 
+  .title-active {
+    font-size: 1.15rem;
+  }
+}
+ 
+@media (max-width: 768px) {
+  .toolbar {
+    padding: 0 1rem;
+  }
+ 
+  .logo-image-active {
+    width: 40px;
+    height: 40px;
+  }
+ 
+  .title-active {
+    font-size: 1rem;
+  }
+ 
+  .nav-buttons-box {
+    gap: 0.8rem;
+  }
+ 
+  .nav-button-active {
+    font-size: 0.9rem !important;
+  }
+}
+ 
+body {
+  margin: 0;
+  padding-top: 55px !important;
+}
+ 
+@media (max-width: 768px) {
+  body {
+    padding-top: 62px;
+  }
+}
+ 
+ 

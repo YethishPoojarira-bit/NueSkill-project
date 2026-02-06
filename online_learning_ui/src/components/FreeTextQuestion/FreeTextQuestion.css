@@ -1,0 +1,29 @@
+.free-text-container {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.free-text-field .MuiOutlinedInput-root {
+  background-color: #2a2a3d;
+  border-radius: 8px;
+}
+
+.free-text-field .MuiOutlinedInput-notchedOutline {
+  border-color: #555;
+}
+
+.free-text-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #888;
+}
+
+.free-text-field textarea {
+  color: white !important;
+}
+
+.free-text-field input {
+  color: white !important;
+}
+
+.free-text-field {
+  margin-top: 8px !important;
+}

@@ -1,0 +1,46 @@
+1. Microsoft Learn – Design & Implement Microsoft DevOps Solutions (AZ‑400)
+course_difficulty: Advanced
+Link: https://learn.microsoft.com/en-us/training/courses/az-400t00
+ 
+Microsoft Learn
+
+Description: The official Microsoft‑led course covering the core of DevOps on Azure: planning DevOps strategy, source control, CI/CD, infrastructure as code, release strategies, security, and feedback loops. 
+Skill Tags: DevOps strategy, Git, CI/CD, release pipelines, infrastructure as code, secrets, monitoring
+
+
+
+2. Microsoft Learn – AZ‑400: Implement CI with Azure Pipelines & GitHub Actions
+course_difficulty: Intermediate
+Link: https://learn.microsoft.com/en-in/training/paths/az-400-implement-ci-azure-pipelines-github-actions
+ 
+Microsoft Learn
+
+Description: Focuses on continuous integration using Azure Pipelines and GitHub Actions. Teaches pipeline configuration, agent management, container build strategies, and more. 
+Microsoft Learn
+
+Skill Tags: CI, YAML pipelines, GitHub Actions, container build, pipeline agents
+
+
+
+
+3. Microsoft Learn – AZ‑400: Secure Continuous Deployment Using Azure Pipelines
+course_difficulty: Intermediate to Advanced
+Link: https://learn.microsoft.com/en-us/training/paths/az-400-implement-secure-continuous-deployment
+
+Description: Covers deployment patterns (canary, blue-green, etc.), deployment gates, secrets management, configuration, and integration with identity systems. 
+Microsoft Learn
+
+Skill Tags: Deployment strategies, security, secrets, progressive delivery, Azure App Configuration, Key Vault
+
+
+
+
+
+4. 6. Udemy – AZ-400 Designing & Implementing Microsoft DevOps Solutions
+course_difficulty: Intermediate to Advanced
+Link: https://www.udemy.com/course/azure100
+
+Description: Very comprehensive AZ‑400 preparation course. Covers everything from source control (Git), CI/CD, infrastructure as code, security/compliance, release strategy, and instrumentation. Uses real-world examples. 
+Udemy
+
+Skill Tags: AZ‑400 exam prep, CI/CD, Git, pipelines, infrastructure, security, instrumentation

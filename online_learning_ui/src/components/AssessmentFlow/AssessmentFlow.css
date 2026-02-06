@@ -1,0 +1,84 @@
+.assessment-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 90vh;
+  width: 100%;
+  padding: 40px 20px;
+  background-color: #0f1e36;
+  color: white !important;
+}
+
+
+.assessment-card {
+  width: 100%;
+  max-width: 900px;
+  min-height: 600px; 
+  background-color: #151526 !important;
+  box-shadow: 0px 4px 20px rgba(188, 202, 236, 0.6);
+  padding: 24px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.assessment-card .MuiCardContent-root {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+}
+
+
+.assessment-content {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.assessment-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.assessment-progress {
+  height: 8px !important;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  background-color: #f1e6e6 !important;
+}
+.assessment-progress .MuiLinearProgress-bar {
+  background-color: #1976d2 !important;
+}
+
+.assessment-question {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-weight: bold;
+  color: white !important;
+  text-align: left;
+  font-size: 20px;
+}
+
+.assessment-time {
+  font-weight: bold;
+  color: #aaa;
+}
+.assessment-time.warning {
+  color: red;
+}
+
+.timer-icon {
+  font-size: 18px;
+  vertical-align: middle;
+  margin-right: 6px;
+  color: #e0e0e0;
+}
+.assessment-time.warning .timer-icon {
+  color: red;
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "content": "1. Microsoft Learn – Design & Implement Microsoft DevOps Solutions (AZ‑400)\ncourse_difficulty: Advanced\nLink: https://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription: The official Microsoft‑led course covering the core of DevOps on Azure: planning DevOps strategy, source control, CI/CD, infrastructure as code, release strategies, security, and feedback loops. \nSkill Tags: DevOps strategy, Git, CI/CD, release pipelines, infrastructure as code, secrets, monitoring\n",
+    "metadata": {
+      "chunk_id": "f7_DevOps_Courses_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\7_DevOps_Courses_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 4,
+      "timestamp": "2025-11-17T20:34:11.508982Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/courses/az-400t00"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [],
+      "keywords": [
+        "DevOps",
+        "Azure",
+        "CI/CD",
+        "Git",
+        "infrastructure as code",
+        "release pipelines",
+        "monitoring",
+        "security",
+        "feedback loops",
+        "DevOps strategy"
+      ],
+      "summary": "1. Microsoft Learn – Design & Implement Microsoft DevOps Solutions (AZ‑400)\ncourse_difficulty: Advanced\nLink: https://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription: The official Microsoft‑led course covering the core of DevOps on Azure: planning DevOps strategy,",
+      "word_count": 57,
+      "char_count": 503,
+      "course_title": "Advanced\nLink: https://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription: The official Microsoft‑led course covering the core of DevOps on Azure: planning DevOps strategy, source control, CI/CD, infrastructure as code, release strategies, security, and feedback loops. \nSkill Tags: DevOps strategy, Git, CI/CD, release pipelines, infrastructure as code, secrets, monitoring",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "Microsoft Learn – Design & Implement Microsoft DevOps Solutions (AZ‑400)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "2. Microsoft Learn – AZ‑400: Implement CI with Azure Pipelines & GitHub Actions\ncourse_difficulty: Intermediate\nLink: https://learn.microsoft.com/en-in/training/paths/az-400-implement-ci-azure-pipelines-github-actions\n \nMicrosoft Learn\n\nDescription: Focuses on continuous integration using Azure Pipelines and GitHub Actions. Teaches pipeline configuration, agent management, container build strategies, and more. \nMicrosoft Learn\n\nSkill Tags: CI, YAML pipelines, GitHub Actions, container build, pipeline agents\n",
+    "metadata": {
+      "chunk_id": "f7_DevOps_Courses_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\7_DevOps_Courses_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 4,
+      "timestamp": "2025-11-17T20:34:14.379875Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-in/training/paths/az-400-implement-ci-azure-pipelines-github-actions"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Continuous Integration",
+        "Azure Pipelines",
+        "GitHub Actions",
+        "YAML pipelines",
+        "pipeline configuration",
+        "agent management",
+        "container build strategies",
+        "DevOps",
+        "automation",
+        "CI/CD"
+      ],
+      "summary": "2. Microsoft Learn – AZ‑400: Implement CI with Azure Pipelines & GitHub Actions\ncourse_difficulty: Intermediate\nLink: https://learn.microsoft.com/en-in/training/paths/az-400-implement-ci-azure-pipelines-github-actions\n \nMicrosoft Learn\n\nDescription: Focuses on continuous integration using Azure Pipe",
+      "word_count": 53,
+      "char_count": 513,
+      "course_title": "Implement CI with Azure Pipelines & GitHub Actions\ncourse_difficulty: Intermediate\nLink: https://learn.microsoft.com/en-in/training/paths/az-400-implement-ci-azure-pipelines-github-actions\n \nMicrosoft Learn\n\nDescription: Focuses on continuous integration using Azure Pipelines and GitHub Actions. Teaches pipeline configuration, agent management, container build strategies, and more. \nMicrosoft Learn\n\nSkill Tags: CI, YAML pipelines, GitHub Actions, container build, pipeline agents",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "Microsoft Learn – AZ‑400"
+    }
+  },
+  {
+    "content": "3. Microsoft Learn – AZ‑400: Secure Continuous Deployment Using Azure Pipelines\ncourse_difficulty: Intermediate to Advanced\nLink: https://learn.microsoft.com/en-us/training/paths/az-400-implement-secure-continuous-deployment\n\nDescription: Covers deployment patterns (canary, blue-green, etc.), deployment gates, secrets management, configuration, and integration with identity systems. \nMicrosoft Learn\n\nSkill Tags: Deployment strategies, security, secrets, progressive delivery, Azure App Configuration, Key Vault\n",
+    "metadata": {
+      "chunk_id": "f7_DevOps_Courses_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\7_DevOps_Courses_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 4,
+      "timestamp": "2025-11-17T20:34:16.459340Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/paths/az-400-implement-secure-continuous-deployment"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Advanced",
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Azure Pipelines",
+        "continuous deployment",
+        "deployment patterns",
+        "canary deployment",
+        "blue-green deployment",
+        "secrets management",
+        "Azure App Configuration",
+        "Key Vault",
+        "security",
+        "progressive delivery"
+      ],
+      "summary": "3. Microsoft Learn – AZ‑400: Secure Continuous Deployment Using Azure Pipelines\ncourse_difficulty: Intermediate to Advanced\nLink: https://learn.microsoft.com/en-us/training/paths/az-400-implement-secure-continuous-deployment\n\nDescription: Covers deployment patterns (canary, blue-green, etc.), deploy",
+      "word_count": 49,
+      "char_count": 515,
+      "course_title": "Secure Continuous Deployment Using Azure Pipelines\ncourse_difficulty: Intermediate to Advanced\nLink: https://learn.microsoft.com/en-us/training/paths/az-400-implement-secure-continuous-deployment\n\nDescription: Covers deployment patterns (canary, blue-green, etc.), deployment gates, secrets management, configuration, and integration with identity systems. \nMicrosoft Learn\n\nSkill Tags: Deployment strategies, security, secrets, progressive delivery, Azure App Configuration, Key Vault",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "Microsoft Learn – AZ‑400"
+    }
+  },
+  {
+    "content": "4. 6. Udemy – AZ-400 Designing & Implementing Microsoft DevOps Solutions\ncourse_difficulty: Intermediate to Advanced\nLink: https://www.udemy.com/course/azure100\n\nDescription: Very comprehensive AZ‑400 preparation course. Covers everything from source control (Git), CI/CD, infrastructure as code, security/compliance, release strategy, and instrumentation. Uses real-world examples. \nUdemy\n\nSkill Tags: AZ‑400 exam prep, CI/CD, Git, pipelines, infrastructure, security, instrumentation\n",
+    "metadata": {
+      "chunk_id": "f7_DevOps_Courses_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\7_DevOps_Courses_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 4,
+      "timestamp": "2025-11-17T20:34:19.010769Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/azure100"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Advanced",
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "AZ-400",
+        "DevOps",
+        "Git",
+        "CI/CD",
+        "infrastructure as code",
+        "security compliance",
+        "release strategy",
+        "instrumentation",
+        "pipelines",
+        "exam preparation"
+      ],
+      "summary": "4. 6. Udemy – AZ-400 Designing & Implementing Microsoft DevOps Solutions\ncourse_difficulty: Intermediate to Advanced\nLink: https://www.udemy.com/course/azure100\n\nDescription: Very comprehensive AZ‑400 preparation course.",
+      "word_count": 53,
+      "char_count": 486,
+      "course_title": "Intermediate to Advanced\nLink: https://www.udemy.com/course/azure100\n\nDescription: Very comprehensive AZ‑400 preparation course. Covers everything from source control (Git), CI/CD, infrastructure as code, security/compliance, release strategy, and instrumentation. Uses real-world examples. \nUdemy\n\nSkill Tags: AZ‑400 exam prep, CI/CD, Git, pipelines, infrastructure, security, instrumentation",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "6. Udemy – AZ-400 Designing & Implementing Microsoft DevOps Solutions\ncourse_difficulty"
+    }
+  }
+]

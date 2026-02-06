@@ -1,0 +1,108 @@
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - online_learning_ui/**
+
+variables:
+- group: Neuskill
+
+stages:
+- stage: Build
+  displayName: "Build Frontend"
+  jobs:
+  - job: BuildFrontend
+    pool:
+      vmImage: 'windows-latest'
+    steps:
+    - task: NodeTool@0
+      displayName: "Install Node.js"
+      inputs:
+        versionSpec: '22.x'
+
+    - script: |
+        cd online_learning_ui
+        echo "Installing dependencies..."
+        npm ci
+      displayName: "Install Dependencies"
+
+    - script: |
+        cd online_learning_ui
+        echo "Running TypeScript check..."
+        npx tsc --noUnusedLocals false --noUnusedParameters false
+      displayName: "TypeScript Validation"
+
+    - script: |
+        cd online_learning_ui
+        echo "Running Vite build with environment variables..."
+        npx vite build
+      displayName: "Build with Vite"
+      env:
+        VITE_FIREBASE_API_KEY: $(VITE_FIREBASE_API_KEY)
+        VITE_FIREBASE_AUTH_DOMAIN: $(VITE_FIREBASE_AUTH_DOMAIN)
+        VITE_FIREBASE_PROJECT_ID: $(VITE_FIREBASE_PROJECT_ID)
+        VITE_FIREBASE_STORAGE_BUCKET: $(VITE_FIREBASE_STORAGE_BUCKET)
+        VITE_FIREBASE_MESSAGING_SENDER_ID: $(VITE_FIREBASE_MESSAGING_SENDER_ID)
+        VITE_FIREBASE_APP_ID: $(VITE_FIREBASE_APP_ID)
+        VITE_FIREBASE_MEASUREMENT_ID: $(VITE_FIREBASE_MEASUREMENT_ID)
+        VITE_FIREBASE_ORIGIN: $(VITE_FIREBASE_ORIGIN)
+
+        VITE_AUTH_API_VALIDATE_URL: $(VITE_AUTH_API_VALIDATE_URL)
+        VITE_AUTH_API_LOGIN_URL: $(VITE_AUTH_API_LOGIN_URL)
+        VITE_AUTH_API_REGISTER_URL: $(VITE_AUTH_API_REGISTER_URL)
+        VITE_AUTH_API_BASE_URL: $(VITE_AUTH_API_BASE_URL)
+        VITE_API_BASE_URL: $(VITE_API_BASE_URL)
+        VITE_API_URL: $(VITE_API_URL)
+        VITE_API_GET_ALL_QUESTIONS: $(VITE_API_GET_ALL_QUESTIONS)
+        VITE_API_GET_ALL_SUBMISSIONS: $(VITE_API_GET_ALL_SUBMISSIONS)
+        VITE_API_POST_ALL_SUBMISSIONS: $(VITE_API_POST_ALL_SUBMISSIONS)
+        VITE_API_SUBMIT_ALL_REVIEWS: $(VITE_API_SUBMIT_ALL_REVIEWS)
+        VITE_API_GET_REVIEW: $(VITE_API_GET_REVIEW)
+        VITE_API_GENERATE_FEEDBACK: $(VITE_API_GENERATE_FEEDBACK)
+        VITE_API_SIGNALR_HUB_URL: $(VITE_API_SIGNALR_HUB_URL)
+        VITE_API_SME_SIGNALR_HUB_URL: $(VITE_API_SME_SIGNALR_HUB_URL)
+        VITE_API_NOTIFICATION_URL: $(VITE_API_NOTIFICATION_URL)
+
+
+    - task: ArchiveFiles@2
+      displayName: "Archive Build Output"
+      inputs:
+        rootFolderOrFile: '$(Build.SourcesDirectory)/online_learning_ui/dist'
+        includeRootFolder: false
+        archiveType: 'zip'
+        archiveFile: '$(Build.ArtifactStagingDirectory)/frontend.zip'
+        replaceExistingArchive: true
+
+    - task: PublishBuildArtifacts@1
+      displayName: "Publish Frontend Artifact"
+      inputs:
+        pathToPublish: '$(Build.ArtifactStagingDirectory)/frontend.zip'
+        artifactName: 'frontend'
+        publishLocation: 'Container'
+
+- stage: Deploy
+  displayName: "Deploy Frontend to Azure Web App"
+  dependsOn: Build
+  jobs:
+  - job: DeployFrontend
+    displayName: "Deploy NeuSkill Frontend"
+    pool:
+      vmImage: 'windows-latest'
+    steps:
+    - task: DownloadBuildArtifacts@0
+      displayName: "Download Frontend Artifact"
+      inputs:
+        buildType: 'current'
+        downloadType: 'single'
+        artifactName: 'frontend'
+        downloadPath: '$(Pipeline.Workspace)'
+
+    - task: AzureWebApp@1
+      displayName: "Deploy to Azure Web App - NeuSkill Frontend"
+      inputs:
+        azureSubscription: 'online-learning-portal'
+        appName: 'NeuSkill-Frontend'
+        package: '$(Pipeline.Workspace)/frontend/frontend.zip'
+        appType: webApp

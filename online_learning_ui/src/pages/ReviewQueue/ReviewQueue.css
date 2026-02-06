@@ -1,0 +1,215 @@
+.content-wrapper {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .content-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (min-width: 900px) {
+  .content-wrapper {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+.title {
+  color: #fff !important;
+  font-weight: bold !important;
+  margin-bottom: 32px !important;
+}
+
+.filters-container {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .filters-container {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .filters-container {
+    flex-direction: column;
+  }
+}
+
+.select-styles,
+.select-styles.MuiInputBase-root {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  min-width: 200px !important;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .select-styles,
+  .select-styles.MuiInputBase-root {
+    min-width: 100% !important;
+    width: 100%;
+  }
+}
+
+.select-styles .MuiSelect-icon {
+  color: #ffffff !important;
+}
+
+.select-styles .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(255, 255, 255, 0.23) !important;
+}
+
+.search-field .MuiOutlinedInput-root {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+
+.search-field input {
+  color: #ffffff !important;
+}
+
+.loading-spinner {
+  color: #60a5fa !important;
+  margin-top: 32px !important;
+}
+
+.error-text {
+  color: #ef4444 !important;
+}
+
+.no-results-text {
+  color: #9ca3af !important;
+}
+
+.card-wrapper {
+  background-color: #222938 !important;
+  border-radius: 8px !important;
+  padding: 24px !important;
+  margin-bottom: 24px !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5) !important;
+  transition: transform 0.2s !important;
+  cursor: default !important;
+  pointer-events: auto !important;
+}
+
+.card-wrapper:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.6) !important;
+}
+
+.skill-name-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.skill-name-text {
+  color: #60a5fa !important;
+  font-weight: 700 !important;
+  font-size: 1.5rem !important;
+}
+
+.assignment-title-text {
+  font-weight: 600 !important;
+  color: #fff !important;
+  margin-bottom: 8px !important;
+  font-size: 1rem !important;
+}
+
+.submitted-date {
+  color: #aaa !important;
+}
+
+.card-bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -4px;
+}
+
+.status-chips,
+.status-chips.MuiChip-root {
+  background-color: #a6d1f9 !important;
+  font-weight: bold !important;
+  color: #000 !important;
+  height: 28px !important;
+  pointer-events: none !important;
+}
+
+.status-chip-ready,
+.status-chip-ready.MuiChip-root {
+  background-color: #3b82f6 !important;
+  color: #fff !important;
+  font-weight: bold !important;
+  height: 28px !important;
+  pointer-events: none !important;
+}
+
+.status-chip-in-review,
+.status-chip-in-review.MuiChip-root {
+  background-color: #f59e0b !important;
+  color: #fff !important;
+  font-weight: bold !important;
+  height: 28px !important;
+  pointer-events: none !important;
+}
+
+.status-chip-reviewed,
+.status-chip-reviewed.MuiChip-root {
+  background-color: #10b981 !important;
+  color: #fff !important;
+  font-weight: bold !important;
+  height: 28px !important;
+  pointer-events: none !important;
+}
+
+.chip-button,
+.chip-button.MuiChip-root,
+.chip-button.MuiButtonBase-root {
+  background-color: #2563eb !important;
+  color: #fff !important;
+  font-weight: bold !important;
+  cursor: pointer !important;
+  font-size: 1rem !important;
+  height: 42px !important;
+  min-width: 120px !important;
+  border-radius: 8px !important;
+  pointer-events: auto !important;
+  z-index: 10 !important;
+  position: relative !important;
+}
+
+.chip-button:hover,
+.chip-button.MuiChip-root:hover,
+.chip-button.MuiButtonBase-root:hover {
+  background-color: #1e40af !important;
+}
+
+.pagination-container {
+  align-items: center;
+  margin-top: 32px !important;
+  margin-bottom: 32px !important;
+}
+
+.pagination-styles .MuiPaginationItem-root {
+  color: #fff !important;
+}
+
+.pagination-styles .Mui-selected {
+  background-color: #ff4500 !important;
+  color: #fff !important;
+}

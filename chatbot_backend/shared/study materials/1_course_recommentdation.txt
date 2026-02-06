@@ -1,0 +1,102 @@
+1. MIT 6.S191: Introduction to Deep Learning
+course_difficulty: Advanced
+
+Link: [https://www.youtube.com/watch?v=ErnWZxJovaM](https://www.youtube.com/watch?v=ErnWZxJovaM)
+Source: MIT OpenCourseWare
+Description:
+This advanced machine learning course focuses on deep learning techniques used in modern supervised learning, unsupervised learning, and reinforcement learning systems. It covers neural networks, perceptrons, activation functions, forward propagation, backpropagation, and optimization algorithms. Learners study convolutional neural networks (CNNs) for image-based machine learning tasks, recurrent neural networks (RNNs/LSTMs/GRUs) for sequence-based machine learning tasks, and transformer models for NLP-based machine learning tasks. The course also covers generative deep learning (GANs, VAEs), clustering-based unsupervised learning, and deep reinforcement learning. Includes hands-on TensorFlow labs, data preprocessing, feature engineering, model evaluation, and regularization techniques.
+
+Machine learning foundations, neural network architectures
+Supervised learning workflow & classification models
+Unsupervised learning, clustering, generative modelling
+Backpropagation & optimization (SGD, Adam)
+CNNs for computer vision machine learning
+RNNs & sequence modeling for NLP machine learning
+Transformers, attention, large language models
+Deep reinforcement learning algorithms
+TensorFlow-based machine learning labs
+
+
+
+
+2. Stanford CS230: Deep Learning
+course_difficulty: Advanced
+
+Link: [https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)
+Description:
+Stanford CS230 is an advanced machine learning and deep learning course that teaches the end-to-end process of building real-world supervised learning and unsupervised learning systems. Topics include neural networks, gradient descent optimization, regularization, hyperparameter tuning, and the full machine learning model development pipeline. Learners build CNNs for computer vision machine learning tasks, RNNs/LSTMs/GRUs for sequential machine learning, and transformer-based deep learning for NLP. The course includes transfer learning, representation learning, generative deep learning models, and adversarial machine learning robustness. Strong emphasis on classification, regression, model evaluation, clustering, and deployment-ready machine learning workflows.
+
+Supervised learning & neural network training
+Unsupervised learning & representation learning
+CNNs for visual machine learning tasks
+RNNs, LSTMs, GRUs for sequence learning
+Transformers for advanced machine learning in NLP
+GANs & adversarial machine learning
+Model tuning: learning rate, batch size, regularization
+Transfer learning & embeddings
+Machine learning deployment and error analysis
+
+
+
+3. freeCodeCamp: Machine Learning with Python
+course_difficulty: Intermediate
+
+Link: [https://www.freecodecamp.org/learn/machinelearningwithpython](https://www.freecodecamp.org/learn/machinelearningwithpython)
+Source: freeCodeCamp
+Description:
+A practical, project-based machine learning course focusing on supervised learning, unsupervised learning, classification, regression, clustering, and neural networks using Python. Learners implement algorithms with scikit-learn and TensorFlow, perform data preprocessing, feature engineering, normalization, dimensionality reduction (PCA), and evaluate models using common machine learning metrics (accuracy, precision, recall, F1-score). Includes hands-on development of machine learning pipelines, clustering-based similarity models, and neural network training.
+
+Data preprocessing, feature engineering, normalisation
+Model evaluation metrics (accuracy, F1, confusion matrices)
+Crossvalidation, train/test splitting
+Supervised learning: classification & regression
+Machine learning model evaluation & metrics
+Data preprocessing & feature scaling
+Neural networks with TensorFlow
+sklearn pipelines, cross-validation, train/test splits
+Hands-on machine learning projects
+
+
+
+
+4. Hugging Face: Deep Reinforcement Learning Course
+course_difficulty: Intermediate
+
+Link: [https://huggingface.co/learn/deeprlcourse/en/unit0/introduction](https://huggingface.co/learn/deeprlcourse/en/unit0/introduction)
+Source: Hugging Face
+Description:
+A technical machine learning curriculum dedicated to reinforcement learning, deep reinforcement learning, and agent-based learning systems. Covers the fundamentals of state-action modelling, reward-based learning, Q-learning, Deep Q-Networks (DQN), policy-gradient methods, actor-critic algorithms, multi-agent learning, and human-feedback–driven machine learning (RLHF). Hands-on implementation with TensorFlow or PyTorch strengthens understanding of machine learning model training, state representation, and reward optimization.
+
+RL fundamentals: states, actions, rewards, policies
+Qlearning & Deep QNetworks
+Policygradient & actorcritic algorithms
+Multiagent reinforcement learning
+RLHF & human preference optimisation
+Reinforcement learning fundamentals
+Deep reinforcement learning algorithms
+Q-learning & DQN
+Policy-gradient & actor-critic machine learning
+Exploration strategies & reward engineering
+Multi-agent machine learning
+TensorFlow/PyTorch RL implementations
+
+
+
+
+5. Harvard University: Machine Learning for Building Models
+course_difficulty:Intermediate
+
+Link: [https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels](https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels)
+Source: Harvard University
+Description:
+This course teaches supervised learning, unsupervised learning, clustering, classification, regression, and dimensionality reduction, with a strong focus on applied machine learning workflows. Learners explore PCA, similarity-based recommendation systems, regularization techniques (ridge, lasso), cross-validation, and model tuning. Includes hands-on experiments with clustering-based unsupervised learning, classification-based supervised learning, and end-to-end machine learning pipeline design.
+
+Supervised learning: classification & regression techniques
+Unsupervised learning: clustering, similaritybased grouping, PCA
+Crossvalidation & evaluation methods
+Regularisation: ridge, lasso
+Recommendation systems using similarity metrics
+Regularization (L1, L2)
+Cross-validation & model evaluation
+Data preprocessing for machine learning
+Model selection & error analysis

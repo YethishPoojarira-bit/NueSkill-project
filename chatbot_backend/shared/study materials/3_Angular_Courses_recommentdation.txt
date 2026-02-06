@@ -1,0 +1,118 @@
+1. Angular – Official Angular Tutorial (angular.dev)
+course_difficulty: Beginner
+
+Link:
+https://angular.dev/tutorials/learn-angular
+
+Description:
+A beginner-friendly, hands-on introduction to modern Angular using the official Angular documentation. The course walks learners through building a complete Angular application using standalone components, TypeScript, Angular CLI, templates, reactivity with Signals, and dependency injection. It explains component-driven architecture, routing, form handling, HTTP communication, and best practices for scalable frontend development. Designed for learners with basic JavaScript/TypeScript knowledge.
+
+Skill Tags:
+Angular fundamentals,
+TypeScript basics,
+components & templates,
+data binding,
+Angular Signals,
+dependency injection,
+routing,
+services,
+forms (template-driven & reactive),
+HTTP client,
+Angular CLI,
+frontend architecture.
+
+
+
+
+2. FreeCodeCamp – Full Angular Course (YouTube)
+
+course_difficulty: Beginner
+
+Link:
+https://www.youtube.com/watch?v=AAu8bjj6-UI
+
+Description:
+A complete crash course for beginners, explaining Angular's core building blocks with practical examples. Covers setting up Angular with CLI, creating components, data binding, directives, pipes, services, dependency injection, routing, and API integration. The course includes building functional projects to understand real-world usage.
+
+Skill Tags:
+Angular basics,
+components & directives,
+pipes,
+routing,
+services & DI,
+two-way data binding,
+HTTP requests,
+project-based Angular,
+frontend app structure,
+state handling.
+
+
+
+
+3. Coursera – Single Page Web Applications with AngularJS (by Johns Hopkins University)
+course_difficulty: Intermediate
+
+Link:
+https://www.coursera.org/learn/single-page-web-apps-with-angularjs
+
+Description:
+Though focused on AngularJS (older version), this course builds strong foundational understanding of how Angular architecture works. It covers components, controllers, directives, dependency injection, services, single-page application structure, routing, and client–server communication. It's helpful for understanding Angular’s evolution and MVC-style frontend design.
+
+Skill Tags:
+SPA fundamentals,
+AngularJS basics,
+MVC pattern,
+routing,
+services,
+HTTP communication,
+directives,
+dependency injection.
+
+
+
+
+4. Udemy – Angular The Complete Guide (by Maximilian Schwarzmüller)
+course_difficulty: Intermediate
+
+Link:
+https://www.udemy.com/course/the-complete-guide-to-angular-2/
+
+Description:
+One of the most popular, in-depth Angular courses covering everything from beginner to advanced. Learners explore Angular architecture, TypeScript, templates, directives, using services, routing, reactive forms, Angular modules, RxJS Observables, state management, lazy loading, and deploying Angular applications. Includes several advanced real-world projects.
+
+Skill Tags:
+Angular architecture,
+TypeScript deep dive,
+advanced components,
+pipes & directives,
+routing & guards,
+reactive forms,
+RxJS Observables,
+state management,
+lazy loading modules,
+HTTP data handling,
+deployment.
+
+
+
+
+
+5. Pluralsight – Angular Fundamentals
+course_difficulty: Intermediate
+
+Link:
+https://www.pluralsight.com/courses/angular-fundamentals
+
+Description:
+A structured course that explains core Angular concepts required for professional development. It teaches component lifecycle, data flows, dependency injection system, change detection, forms, routing, and API communication. Great for developers aiming to understand Angular’s internal mechanisms and enterprise coding standards.
+
+Skill Tags:
+Angular design patterns,
+component lifecycle,
+change detection,
+DI system,
+routing & modules,
+HTTP client,
+reactive programming,
+forms (template + reactive),
+enterprise Angular patterns.

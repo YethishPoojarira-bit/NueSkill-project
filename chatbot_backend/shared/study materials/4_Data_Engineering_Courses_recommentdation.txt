@@ -1,0 +1,115 @@
+1. IBM – Data Engineering Professional Certificate (Coursera)
+
+course_difficulty: Beginner to Intermediate
+
+Link:
+https://www.coursera.org/professional-certificates/ibm-data-engineer
+
+Description:
+A complete data engineering track teaching SQL, NoSQL, ETL pipelines, data warehousing concepts, big data systems (Hadoop, Spark), and data pipeline orchestration. Learners build real projects using IBM tools along with open-source platforms. It includes hands-on practice with distributed computing, database design, and workflow automation.
+
+Skill Tags:
+SQL fundamentals,
+NoSQL databases,
+ETL pipeline building,
+Hadoop basics,
+Apache Spark,
+data warehouses,
+distributed computing,
+workflow automation,
+data modeling,
+big data engineering.
+
+
+
+
+
+2. Udacity – Data Engineering Nanodegree
+course_difficulty: Intermediate
+
+Link:
+https://www.udacity.com/course/data-engineer-nanodegree--nd027
+
+Description:
+A project-heavy program exploring data modeling, cloud data lakes, ETL pipelines, Airflow orchestration, distributed file systems, real-time data streaming, and warehouse design. Learners build industry-grade pipelines using AWS (S3, Redshift), Apache Airflow, and Spark, gaining production-ready pipeline experience.
+
+Skill Tags:
+data modeling,
+cloud data warehouses,
+data lakes,
+Airflow orchestration,
+Spark ETL pipelines,
+AWS S3, Redshift,
+distributed systems,
+batch & streaming data,
+schema design,
+real-time analytics.
+
+
+
+
+3. Coursera – Data Engineering on Google Cloud
+course_difficulty: Intermediate
+
+Link:
+https://www.coursera.org/specializations/gcp-data-engineering
+
+Description:
+This specialization covers end-to-end data engineering workflows on Google Cloud. Topics include designing data pipelines, building streaming systems with Dataflow, managing pub/sub messaging, using BigQuery for analytics, and deploying ML models at scale. Strong focus on distributed ETL, orchestration, and modern cloud architecture.
+
+Skill Tags:
+Google Cloud Dataflow,
+Pub/Sub streaming,
+BigQuery analytics,
+Data ingestion pipelines,
+real-time data processing,
+distributed architecture,
+cloud ETL,
+data warehousing,
+machine learning deployment basics.
+
+
+
+
+4. DataCamp – Data Engineer Career Track
+course_difficulty: Intermediate
+
+Link:
+https://www.datacamp.com/tracks/data-engineer
+
+Description:
+A practical, hands-on training program that covers Python, SQL, PostgreSQL, data ingestion, ETL frameworks, data modeling, pipelines, and cloud fundamentals. Includes modules on Shell scripting, Airflow, AWS, and Spark, with guided projects to build real-world pipelines.
+
+Skill Tags:
+Python for pipelines,
+SQL & PostgreSQL,
+data ingestion,
+data modeling,
+ETL pipelines,
+Airflow basics,
+cloud engineering,
+Spark for big data,
+shell scripting,
+pipeline automation.
+
+
+5. YouTube – Data Engineering Full Course (Simplilearn)
+course_difficulty: Beginner
+
+Link:
+https://www.youtube.com/watch?v=nyL46pc1VqI&utm_source
+
+Description:
+A full video course covering data engineering concepts including data pipeline design, ETL workflows, data lakes vs. data warehouses, batch vs. streaming, Hadoop ecosystem, Apache Spark, Kafka, and cloud architec­ture. Perfect for learners wanting a long-format free introduction.
+
+Skill Tags:
+data pipeline basics,
+ETL concepts,
+data lakes,
+data warehouses,
+Hadoop,
+Spark,
+Kafka basics,
+batch vs. streaming,
+cloud data architecture,
+distributed processing.

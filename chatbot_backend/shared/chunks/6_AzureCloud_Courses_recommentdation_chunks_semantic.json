@@ -1,0 +1,270 @@
+[
+  {
+    "content": "1. Microsoft Learn – Azure Fundamentals (AZ‑900) Learning Path\ncourse_difficulty: Beginner\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/azure-fundamentals/\n\nDescription:\nA foundational self‑paced learning path by Microsoft covering core cloud concepts, the architecture of Microsoft Azure, core Azure services (compute, storage, networking), identity, governance, and cost management. Ideal for beginners with little to no cloud background.\n\nSkill Tags:\ncloud concepts, \nAzure services, \ncompute & storage, \nnetworking fundamentals, \nidentity & access, \nAzure governance, \ncost & billing\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:12.398855Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "Azure Fundamentals",
+        "cloud concepts",
+        "Azure services",
+        "compute",
+        "storage",
+        "networking",
+        "identity and access",
+        "Azure governance",
+        "cost management",
+        "billing"
+      ],
+      "summary": "1. Microsoft Learn – Azure Fundamentals (AZ‑900) Learning Path\ncourse_difficulty: Beginner\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/azure-fundamentals/\n\nDescription:\nA foundational self‑paced learning path by Microsoft covering core cloud concepts, the architecture of Microsoft Azure,",
+      "word_count": 69,
+      "char_count": 599,
+      "course_title": "Beginner\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/azure-fundamentals/\n\nDescription:\nA foundational self‑paced learning path by Microsoft covering core cloud concepts, the architecture of Microsoft Azure, core Azure services (compute, storage, networking), identity, governance, and cost management. Ideal for beginners with little to no cloud background.\n\nSkill Tags:\ncloud concepts, \nAzure services, \ncompute & storage, \nnetworking fundamentals, \nidentity & access, \nAzure governance, \ncost & billing",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "Microsoft Learn – Azure Fundamentals (AZ‑900) Learning Path\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "2. Coursera – Introduction to Microsoft Azure Cloud Services\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.coursera.org/learn/microsoft-azure-cloud-services\n\nDescription:\nA beginner‑level Coursera course offered by Microsoft that runs ~9 hours. Covers the fundamentals of Azure: cloud benefits, core services, compute, storage, networking, databases, virtual machines, and networking in Azure. Good for getting a broad overview of Azure cloud services.\n\nSkill Tags:\nAzure fundamentals, \ncloud computing, \nvirtual machines, \nnetworking, \ndatabase services, \nstorage options, \ncloud infrastructure\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:15.179144Z",
+      "headings": [],
+      "links": [
+        "https://www.coursera.org/learn/microsoft-azure-cloud-services"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Beginner",
+        "beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "Azure fundamentals",
+        "cloud computing",
+        "virtual machines",
+        "networking",
+        "database services",
+        "storage options",
+        "cloud infrastructure",
+        "Microsoft Azure",
+        "core services",
+        "compute"
+      ],
+      "summary": "2. Coursera – Introduction to Microsoft Azure Cloud Services\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.coursera.org/learn/microsoft-azure-cloud-services\n\nDescription:\nA beginner‑level Coursera course offered by Microsoft that runs ~9 hours. Covers the fundamentals of Azure: cloud benefits, core",
+      "word_count": 69,
+      "char_count": 597,
+      "course_title": "Beginner\n\nLink:\nhttps://www.coursera.org/learn/microsoft-azure-cloud-services\n\nDescription:\nA beginner‑level Coursera course offered by Microsoft that runs ~9 hours. Covers the fundamentals of Azure: cloud benefits, core services, compute, storage, networking, databases, virtual machines, and networking in Azure. Good for getting a broad overview of Azure cloud services.\n\nSkill Tags:\nAzure fundamentals, \ncloud computing, \nvirtual machines, \nnetworking, \ndatabase services, \nstorage options, \ncloud infrastructure",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "Coursera – Introduction to Microsoft Azure Cloud Services\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "3. Microsoft Learn – Azure Administrator (AZ‑104) Training Course\ncourse_difficulty: Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-104t00\n\nDescription:\nAn intermediate‑level training course for the role of Azure Administrator. It covers managing Azure subscriptions and identities, implementing storage solutions, deploying and managing virtual machines, networking, monitoring, backup, and governance in Azure. Great for IT professionals moving from basic cloud concepts to hands‑on administration of Azure.\n\nSkill Tags:\nAzure identities & governance, \nstorage implementation, \ncompute resources (VMs), \nvirtual networking, \nmonitoring & backup, \nAzure administration\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:17.141578Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/courses/az-104t00"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "intermediate",
+        "Intermediate",
+        "basic"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Azure Administrator",
+        "Azure subscriptions",
+        "storage solutions",
+        "virtual machines",
+        "networking",
+        "monitoring",
+        "backup",
+        "governance",
+        "Azure identities",
+        "Azure administration"
+      ],
+      "summary": "3. Microsoft Learn – Azure Administrator (AZ‑104) Training Course\ncourse_difficulty: Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-104t00\n\nDescription:\nAn intermediate‑level training course for the role of Azure Administrator. It covers managing Azure subscriptions and id",
+      "word_count": 78,
+      "char_count": 697,
+      "course_title": "Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-104t00\n\nDescription:\nAn intermediate‑level training course for the role of Azure Administrator. It covers managing Azure subscriptions and identities, implementing storage solutions, deploying and managing virtual machines, networking, monitoring, backup, and governance in Azure. Great for IT professionals moving from basic cloud concepts to hands‑on administration of Azure.\n\nSkill Tags:\nAzure identities & governance, \nstorage implementation, \ncompute resources (VMs), \nvirtual networking, \nmonitoring & backup, \nAzure administration",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "Microsoft Learn – Azure Administrator (AZ‑104) Training Course\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "4. Microsoft Learn – AZ‑305: Design Infrastructure Solutions (Azure Architect)\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/\n \nMicrosoft Learn\n\nDescription:\nA learning path aimed at Azure Solution Architects. Covers design of compute, applications, networking, and migration solutions. You’ll learn how to design cloud infrastructure in Azure, architect applications, plan for networking, and design migration strategies. \nMicrosoft Learn\n\nSkill Tags:\nInfrastructure architecture, \ncompute design, \napp architecture, \nvirtual networks, \nmigration planning, \ncloud design patterns\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:19.234821Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [],
+      "keywords": [
+        "Azure",
+        "infrastructure architecture",
+        "compute design",
+        "application architecture",
+        "virtual networks",
+        "migration strategies",
+        "cloud design patterns",
+        "Azure Solution Architect",
+        "networking",
+        "design solutions"
+      ],
+      "summary": "4. Microsoft Learn – AZ‑305: Design Infrastructure Solutions (Azure Architect)\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/\n \nMicrosoft Learn\n\nDescription:\nA learning path aimed at Azure Solution Architects. Covers design of co",
+      "word_count": 69,
+      "char_count": 652,
+      "course_title": "Design Infrastructure Solutions (Azure Architect)\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/\n \nMicrosoft Learn\n\nDescription:\nA learning path aimed at Azure Solution Architects. Covers design of compute, applications, networking, and migration solutions. You’ll learn how to design cloud infrastructure in Azure, architect applications, plan for networking, and design migration strategies. \nMicrosoft Learn\n\nSkill Tags:\nInfrastructure architecture, \ncompute design, \napp architecture, \nvirtual networks, \nmigration planning, \ncloud design patterns",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "Microsoft Learn – AZ‑305"
+    }
+  },
+  {
+    "content": "5. Microsoft Learn – AZ‑400: Design and Implement Microsoft DevOps Solutions\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription:\nFocused on the DevOps role in Azure. Teaches how to plan for DevOps transformation, use source control (Git), set up CI/CD pipelines, container build strategies, release management, infrastructure as code, and feedback loops. Good for those preparing for the AZ-400 certification. \nMicrosoft Learn\n+1\n\nSkill Tags:\nDevOps practices, \nCI/CD, \nGit, \nAzure Pipelines, \ncontainerization, \ninfrastructure as code, \nrelease strategy, \nfeedback automation\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_5",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 5,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:22.143334Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/courses/az-400t00"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [],
+      "keywords": [
+        "DevOps",
+        "Azure",
+        "CI/CD",
+        "Git",
+        "Azure Pipelines",
+        "containerization",
+        "infrastructure as code",
+        "release management",
+        "feedback loops",
+        "AZ-400 certification"
+      ],
+      "summary": "5. Microsoft Learn – AZ‑400: Design and Implement Microsoft DevOps Solutions\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription:\nFocused on the DevOps role in Azure. Teaches how to plan for DevOps transformation, use source ",
+      "word_count": 78,
+      "char_count": 653,
+      "course_title": "Design and Implement Microsoft DevOps Solutions\ncourse_difficulty: Advanced\n\nLink:\nhttps://learn.microsoft.com/en-us/training/courses/az-400t00\n \nMicrosoft Learn\n\nDescription:\nFocused on the DevOps role in Azure. Teaches how to plan for DevOps transformation, use source control (Git), set up CI/CD pipelines, container build strategies, release management, infrastructure as code, and feedback loops. Good for those preparing for the AZ-400 certification. \nMicrosoft Learn\n+1\n\nSkill Tags:\nDevOps practices, \nCI/CD, \nGit, \nAzure Pipelines, \ncontainerization, \ninfrastructure as code, \nrelease strategy, \nfeedback automation",
+      "course_type": "individual_course",
+      "course_number": "5",
+      "course_institution": "Microsoft Learn – AZ‑400"
+    }
+  },
+  {
+    "content": "6. Microsoft Learn – AZ‑500: Secure Compute, Storage, and Databases\ncourse_difficulty: Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/secure-compute-storage-databases/\n \nMicrosoft Learn\n\nDescription:\nA security-focused learning path covering how to secure compute resources, storage, and databases in Azure. Topics include encryption, access control, advanced security, and database protection to help you defend against threats. \nMicrosoft Learn\n\nSkill Tags:\nsecurity engineering, \ncompute security, \ndata encryption, \nstorage security, \ndatabase protection, \nAzure Key Vault\n",
+    "metadata": {
+      "chunk_id": "f6_AzureCloud_Courses_recommentdation_txt_chunk_6",
+      "source_file": ".\\study materials\\6_AzureCloud_Courses_recommentdation.txt",
+      "chunk_index": 6,
+      "total_chunks": 6,
+      "timestamp": "2025-11-17T20:27:24.260371Z",
+      "headings": [],
+      "links": [
+        "https://learn.microsoft.com/en-us/training/paths/secure-compute-storage-databases/"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate",
+        "advanced"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Azure",
+        "security engineering",
+        "compute security",
+        "data encryption",
+        "storage security",
+        "database protection",
+        "access control",
+        "advanced security",
+        "Azure Key Vault",
+        "threat defense"
+      ],
+      "summary": "6. Microsoft Learn – AZ‑500: Secure Compute, Storage, and Databases\ncourse_difficulty: Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/secure-compute-storage-databases/\n \nMicrosoft Learn\n\nDescription:\nA security-focused learning path covering how to secure compute resources, sto",
+      "word_count": 65,
+      "char_count": 599,
+      "course_title": "Secure Compute, Storage, and Databases\ncourse_difficulty: Intermediate\n\nLink:\nhttps://learn.microsoft.com/en-us/training/paths/secure-compute-storage-databases/\n \nMicrosoft Learn\n\nDescription:\nA security-focused learning path covering how to secure compute resources, storage, and databases in Azure. Topics include encryption, access control, advanced security, and database protection to help you defend against threats. \nMicrosoft Learn\n\nSkill Tags:\nsecurity engineering, \ncompute security, \ndata encryption, \nstorage security, \ndatabase protection, \nAzure Key Vault",
+      "course_type": "individual_course",
+      "course_number": "6",
+      "course_institution": "Microsoft Learn – AZ‑500"
+    }
+  }
+]

@@ -1,0 +1,87 @@
+# =========================
+# Global
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.temp
+
+# Environment variables
+# .env
+# .env.*.local
+
+# IDE/Editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.rsuser
+*.sln.docstates
+*.DotSettings.user
+
+# =========================
+# Node / Vite (Frontend)
+# =========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vite / TypeScript cache
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+*.lcov
+
+# =========================
+# ASP.NET Core / .NET (Backend)
+# =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+# Visual Studio
+.vs/
+TestResult*/
+*.VisualState.xml
+
+# Rider / ReSharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Publish outputs
+publish/
+*.Publish.xml
+
+# User secrets (local only)
+secrets.json
+appsettings*.json
+firebase-service-account.json
+*.key
+*.pem
+*.pfx
+
+# Others
+*.dll
+*.exe
+*.db
+*.mdf
+*.ldf

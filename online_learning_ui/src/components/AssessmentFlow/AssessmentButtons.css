@@ -1,0 +1,53 @@
+.assessment-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  padding: 0 10px; 
+}
+
+
+.assessment-prev,
+.assessment-next {
+  background-color: #1976d2 !important;
+  color: white !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  border-radius: 6px !important;
+  text-transform: none !important;
+  transition: all 0.2s ease-in-out !important;
+  width: 120px; 
+  padding: 6px 0 !important; 
+  text-align: center;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+.assessment-prev:hover,
+.assessment-next:hover {
+  background-color: #125aa3 !important;
+  transform: scale(1.03);
+}
+
+
+.assessment-prev:disabled,
+.assessment-next:disabled {
+  background-color: #9bb8e0 !important;
+  color: #f1f1f1 !important;
+  cursor: not-allowed !important;
+  transform: none;
+}
+
+
+@media (max-width: 600px) {
+  .assessment-buttons {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .assessment-prev,
+  .assessment-next {
+    width: 100%;
+  }
+}

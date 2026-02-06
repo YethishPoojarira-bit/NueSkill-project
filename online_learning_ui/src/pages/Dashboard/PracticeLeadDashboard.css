@@ -1,0 +1,383 @@
+.practice-lead-container {
+  background-color: #0f1e2e;
+  min-height: 100vh;
+  padding: 40px 60px;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+}
+
+.practice-lead-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 2.2rem;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.filter-item {
+  height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.filter-dropdown {
+  min-width: 200px;
+  background-color: #1c2b3a !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+}
+
+.date-range-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 640px;
+}
+
+.date-field {
+  width: 280px;
+}
+
+.apply-btn {
+  width: 96px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.date-range-hidden {
+  visibility: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.practice-lead-container .MuiInputLabel-root {
+  color: #b0bec5 !important;
+  font-weight: 500;
+}
+
+.practice-lead-container .MuiOutlinedInput-root {
+  background-color: #1c2b3a !important;
+  border-radius: 10px !important;
+  transition: all 0.2s ease-in-out;
+  height: 44px;
+}
+
+.practice-lead-container .MuiOutlinedInput-root:hover fieldset {
+  border-color: #ff4d00 !important;
+}
+
+.practice-lead-container .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #ff4d00 !important;
+  box-shadow: 0 0 6px rgba(255, 77, 0, 0.6);
+}
+
+.practice-lead-container .MuiOutlinedInput-input {
+  color: #ffffff !important;
+  padding: 12px 14px;
+}
+
+.practice-lead-container .MuiInputBase-input::placeholder {
+  color: #b0bec5 !important;
+  opacity: 1 !important;
+}
+
+.practice-lead-container .MuiSvgIcon-root {
+  color: #ff784e !important;
+}
+
+.practice-lead-container .MuiSelect-select {
+  color: #ffffff !important;
+}
+
+.practice-lead-container .MuiMenuItem-root {
+  color: #1b2a3c !important;
+  font-weight: 500;
+}
+
+.practice-lead-container .MuiDatePicker-root,
+.practice-lead-container .MuiInputBase-root.MuiOutlinedInput-root {
+  background-color: #1c2b3a !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+}
+
+.practice-lead-container .MuiFormHelperText-root {
+  color: #ff6b6b !important;
+}
+
+.practice-lead-container {
+  --calendar-bg: #1b2a3c;
+  --calendar-surface: #1e2f42;
+  --calendar-text: #ffffff;
+  --calendar-muted: #b0bec5;
+  --calendar-accent: #ff4d00;
+  --calendar-hover: rgba(255, 77, 0, 0.2);
+  --calendar-border: rgba(255, 255, 255, 0.12);
+}
+
+.practice-lead-container .MuiPickersPopper-root {
+  z-index: 1400 !important;
+}
+
+.practice-lead-container .MuiPickersPopper-root .MuiPaper-root {
+  background-color: var(--calendar-bg) !important;
+  color: var(--calendar-text) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7) !important;
+  border: 1px solid var(--calendar-border) !important;
+  overflow: hidden;
+}
+
+.practice-lead-container .MuiPickersLayout-root {
+  background-color: var(--calendar-bg) !important;
+  color: var(--calendar-text) !important;
+}
+
+.practice-lead-container .MuiPickersLayout-contentWrapper {
+  background-color: var(--calendar-bg) !important;
+}
+
+.practice-lead-container .MuiPickersCalendarHeader-root {
+  background-color: var(--calendar-surface) !important;
+  color: var(--calendar-text) !important;
+  border-bottom: 1px solid var(--calendar-border) !important;
+}
+
+.practice-lead-container .MuiPickersCalendarHeader-label {
+  color: var(--calendar-text) !important;
+}
+
+.practice-lead-container .MuiPickersArrowSwitcher-root .MuiIconButton-root {
+  color: var(--calendar-accent) !important;
+  background-color: transparent !important;
+}
+
+.practice-lead-container .MuiPickersArrowSwitcher-root .MuiIconButton-root:hover {
+  background-color: var(--calendar-hover) !important;
+}
+
+.practice-lead-container .MuiDayCalendar-header {
+  background-color: var(--calendar-bg) !important;
+}
+
+.practice-lead-container .MuiDayCalendar-weekDayLabel {
+  color: var(--calendar-muted) !important;
+}
+
+.practice-lead-container .MuiPickersSlideTransition-root {
+  background-color: var(--calendar-bg) !important;
+}
+
+.practice-lead-container .MuiPickersDay-root {
+  color: var(--calendar-text) !important;
+  background-color: transparent !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+}
+
+.practice-lead-container .MuiPickersDay-root:hover {
+  background-color: var(--calendar-hover) !important;
+}
+
+.practice-lead-container .MuiPickersDay-root.Mui-selected {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+  border: 2px solid var(--calendar-accent) !important;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.3) !important;
+}
+
+.practice-lead-container .MuiPickersDay-root.Mui-disabled {
+  color: #708090 !important;
+  opacity: 0.6 !important;
+}
+
+.practice-lead-container .MuiPickersDay-root.Mui-focusVisible {
+  outline: 2px solid var(--calendar-accent) !important;
+  outline-offset: 1px !important;
+}
+
+.practice-lead-container .MuiYearCalendar-root,
+.practice-lead-container .MuiMonthCalendar-root {
+  background-color: var(--calendar-bg) !important;
+  color: var(--calendar-text) !important;
+}
+
+.practice-lead-container .MuiPickersYear-yearButton,
+.practice-lead-container .MuiPickersMonth-monthButton {
+  color: var(--calendar-text) !important;
+  border-radius: 10px !important;
+}
+
+.practice-lead-container .MuiPickersYear-yearButton:hover,
+.practice-lead-container .MuiPickersMonth-monthButton:hover {
+  background-color: var(--calendar-hover) !important;
+}
+
+.practice-lead-container .MuiPickersYear-yearButton.Mui-selected,
+.practice-lead-container .MuiPickersMonth-monthButton.Mui-selected {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid var(--calendar-accent) !important;
+  font-weight: 600 !important;
+}
+
+.kpi-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.kpi-card {
+  background-color: #1b2a3c !important;
+  border-radius: 16px !important;
+  text-align: center;
+  flex: 1 1 280px;
+  max-width: 340px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.25s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-4px);
+}
+
+.kpi-label {
+  color: #a0aec0;
+  font-size: 1rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff4d00;
+}
+
+.chart-card {
+  background-color: #1b2a3c !important;
+  border-radius: 16px !important;
+  margin-bottom: 80px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chart-title {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.fixed-export-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2000;
+  pointer-events: auto;
+}
+
+.fixed-export-button button {
+  background-color: #ff4d00 !important;
+  color: #ffffff !important;
+  border-radius: 12px;
+  padding: 12px 22px;
+  text-transform: none;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.fixed-export-button button:hover {
+  background-color: #e64300 !important;
+}
+
+.dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  color: #ffffff;
+}
+
+.dashboard-error-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.dashboard-error-alert {
+  width: 50%;
+  margin: 0 auto;
+}
+
+.no-data-text {
+  text-align: center;
+  color: #ff6b6b;
+  font-size: 1.1rem;
+  margin-top: 60px;
+}
+
+@media (max-width: 1200px) {
+  .date-range-group {
+    min-width: 100%;
+  }
+
+  .date-field {
+    flex: 1 1 240px;
+    width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .practice-lead-container {
+    padding: 24px;
+  }
+
+  .practice-lead-title {
+    font-size: 1.8rem;
+  }
+
+  .filter-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .date-range-group {
+    min-width: 100%;
+  }
+
+  .fixed-export-button {
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .apply-btn {
+    width: 100%;
+    height: 44px;
+  }
+}

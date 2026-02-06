@@ -1,0 +1,203 @@
+[
+  {
+    "content": "1. Udemy – React – The Complete Guide (incl. Hooks, React Router, Redux)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/react-the-complete-guide-incl-redux/?couponCode=CP251118BG1\nDescription: Covers React from scratch: components, JSX, state & props, hooks, routing with React Router, Redux, and even Next.js & server‑side rendering. Very project-oriented with real-world examples.\nSkill Tags: React basics, Hooks (useState, useEffect), React Router, Redux, state management, Next.js, TypeScript, component architecture\n",
+    "metadata": {
+      "chunk_id": "f8_React_Courses_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\8_React_Courses_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:38:29.071727Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/react-the-complete-guide-incl-redux/?couponCode=CP251118BG1"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "React",
+        "Hooks",
+        "React Router",
+        "Redux",
+        "state management",
+        "Next.js",
+        "TypeScript",
+        "component architecture",
+        "server-side rendering",
+        "project-oriented"
+      ],
+      "summary": "1. Udemy – React – The Complete Guide (incl. Hooks, React Router, Redux)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/react-the-complete-guide-incl-redux/?couponCode=CP251118BG1\nDescription: Covers React from scratch: components, JSX, state & props, hooks, routing with React Router",
+      "word_count": 60,
+      "char_count": 537,
+      "course_title": "Beginner\nLink: https://www.udemy.com/course/react-the-complete-guide-incl-redux/?couponCode=CP251118BG1\nDescription: Covers React from scratch: components, JSX, state & props, hooks, routing with React Router, Redux, and even Next.js & server‑side rendering. Very project-oriented with real-world examples.\nSkill Tags: React basics, Hooks (useState, useEffect), React Router, Redux, state management, Next.js, TypeScript, component architecture",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "Udemy – React – The Complete Guide (incl. Hooks, React Router, Redux)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "2. Udemy – The Ultimate React Course 2025: React, Next.js, Redux & More\ncourse_difficulty: Advanced\nLink: https://www.udemy.com/course/the-ultimate-react-course\n\nDescription: Very modern curriculum: build 10+ real-world apps, deeply explore advanced hooks, context API, Redux Toolkit, React Query, Next.js (with app router & Server Components) and performance optimizations. \nUdemy\n\nSkill Tags: Next.js, React Query, Redux Toolkit, Context API, custom hooks, performance (useMemo, useCallback), authentication, component patterns\n",
+    "metadata": {
+      "chunk_id": "f8_React_Courses_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\8_React_Courses_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:38:31.945264Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/the-ultimate-react-course"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "advanced",
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [],
+      "keywords": [
+        "React",
+        "Next.js",
+        "Redux Toolkit",
+        "React Query",
+        "Context API",
+        "advanced hooks",
+        "performance optimization",
+        "authentication",
+        "custom hooks",
+        "component patterns"
+      ],
+      "summary": "2. Udemy – The Ultimate React Course 2025: React, Next.js, Redux & More\ncourse_difficulty: Advanced\nLink: https://www.udemy.com/course/the-ultimate-react-course\n\nDescription: Very modern curriculum: build 10+ real-world apps, deeply explore advanced hooks, context API, Redux Toolkit, React Query, Ne",
+      "word_count": 63,
+      "char_count": 530,
+      "course_title": "React, Next.js, Redux & More\ncourse_difficulty: Advanced\nLink: https://www.udemy.com/course/the-ultimate-react-course\n\nDescription: Very modern curriculum: build 10+ real-world apps, deeply explore advanced hooks, context API, Redux Toolkit, React Query, Next.js (with app router & Server Components) and performance optimizations. \nUdemy\n\nSkill Tags: Next.js, React Query, Redux Toolkit, Context API, custom hooks, performance (useMemo, useCallback), authentication, component patterns",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "Udemy – The Ultimate React Course 2025"
+    }
+  },
+  {
+    "content": "3. Udemy – Modern React with Redux\ncourse_difficulty: Intermediate\nLink:https://www.udemy.com/course/react-redux\n\nDescription: A very popular course by Stephen Grider. Teaches React alongside Redux, React Router, Hooks, and modern design patterns. \n\nSkill Tags: Redux, React Router, state management, Context API, Hooks, design patterns\n",
+    "metadata": {
+      "chunk_id": "f8_React_Courses_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\8_React_Courses_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:38:33.955695Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/react-redux"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "React",
+        "Redux",
+        "React Router",
+        "Hooks",
+        "Context API",
+        "state management",
+        "design patterns",
+        "JavaScript",
+        "front-end development",
+        "web applications"
+      ],
+      "summary": "3. Udemy – Modern React with Redux\ncourse_difficulty: Intermediate\nLink:https://www.udemy.com/course/react-redux\n\nDescription: A very popular course by Stephen Grider. Teaches React alongside Redux, React Router, Hooks, and modern design patterns.",
+      "word_count": 41,
+      "char_count": 337,
+      "course_title": "Intermediate\nLink:https://www.udemy.com/course/react-redux\n\nDescription: A very popular course by Stephen Grider. Teaches React alongside Redux, React Router, Hooks, and modern design patterns. \n\nSkill Tags: Redux, React Router, state management, Context API, Hooks, design patterns",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "Udemy – Modern React with Redux\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "4. Udemy – The Complete React Developer Course (with Hooks & Redux)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/react-2nd-edition/?couponCode=CP251118BG1\n\nDescription: Build and launch real React apps: covers React fundamentals, Webpack, React Router, Redux, testing (Jest), and deployment. \n\nSkill Tags: Webpack, React Router, Redux, Testing, Deployment, ES6+ JavaScript\n",
+    "metadata": {
+      "chunk_id": "f8_React_Courses_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\8_React_Courses_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:38:36.104961Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/react-2nd-edition/?couponCode=CP251118BG1"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "React",
+        "Webpack",
+        "React Router",
+        "Redux",
+        "Jest",
+        "Testing",
+        "Deployment",
+        "ES6+",
+        "JavaScript",
+        "Frontend Development"
+      ],
+      "summary": "4. Udemy – The Complete React Developer Course (with Hooks & Redux)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/react-2nd-edition/?couponCode=CP251118BG1\n\nDescription: Build and launch real React apps: covers React fundamentals, Webpack, React Router, Redux, testing (Jest), and de",
+      "word_count": 44,
+      "char_count": 391,
+      "course_title": "Beginner\nLink: https://www.udemy.com/course/react-2nd-edition/?couponCode=CP251118BG1\n\nDescription: Build and launch real React apps: covers React fundamentals, Webpack, React Router, Redux, testing (Jest), and deployment. \n\nSkill Tags: Webpack, React Router, Redux, Testing, Deployment, ES6+ JavaScript",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "Udemy – The Complete React Developer Course (with Hooks & Redux)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "5. Udemy – React – The Complete Guide with React Hook Redux (Quick Course)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/complete-react-course-w-hooks-react-router-redux-usecontext/\n\nDescription: Short but effective — covers React essentials like JSX, functional components, hooks, context, routing, and Redux. Good when you want a quick but practical intro. \n\nSkill Tags: useState, useEffect, useContext, Redux, React Router, Firebase\n",
+    "metadata": {
+      "chunk_id": "f8_React_Courses_recommentdation_txt_chunk_5",
+      "source_file": ".\\study materials\\8_React_Courses_recommentdation.txt",
+      "chunk_index": 5,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T20:38:37.865208Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/complete-react-course-w-hooks-react-router-redux-usecontext/"
+      ],
+      "markdown_links": [],
+      "course_titles": [],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "React",
+        "JSX",
+        "functional components",
+        "hooks",
+        "useState",
+        "useEffect",
+        "useContext",
+        "Redux",
+        "React Router",
+        "Firebase"
+      ],
+      "summary": "5. Udemy – React – The Complete Guide with React Hook Redux (Quick Course)\ncourse_difficulty: Beginner\nLink: https://www.udemy.com/course/complete-react-course-w-hooks-react-router-redux-usecontext/\n\nDescription: Short but effective — covers React essentials like JSX, functional components, hooks, c",
+      "word_count": 53,
+      "char_count": 453,
+      "course_title": "Beginner\nLink: https://www.udemy.com/course/complete-react-course-w-hooks-react-router-redux-usecontext/\n\nDescription: Short but effective — covers React essentials like JSX, functional components, hooks, context, routing, and Redux. Good when you want a quick but practical intro. \n\nSkill Tags: useState, useEffect, useContext, Redux, React Router, Firebase",
+      "course_type": "individual_course",
+      "course_number": "5",
+      "course_institution": "Udemy – React – The Complete Guide with React Hook Redux (Quick Course)\ncourse_difficulty"
+    }
+  }
+]

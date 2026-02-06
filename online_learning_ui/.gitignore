@@ -1,0 +1,60 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# API keys or config files
+apiKey.js
+config/api.js
+
+# Editor & system files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing coverage
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+out/
+
+# Storybook
+.storybook-out/
+storybook-static/
+
+# Misc
+*.tgz
+*.tar.gz
+
+# Yarn Integrity
+.yarn-integrity
+
+# Optional lock files (if not using consistently)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+.env

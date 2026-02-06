@@ -1,0 +1,50 @@
+1. Great Learning – Basics of Computer Networking
+course_difficulty: Beginner
+Link: https://www.mygreatlearning.com/academy/learn-for-free/courses/basics-of-computer-networking
+
+Description: A free, self-paced course that introduces fundamentals like the OSI model, TCP & UDP, IP addressing, sub‑netting, DNS, and network devices. 
+Skill Tags: OSI model, IP addressing, subnetting, TCP/IP, network devices, network protocols
+
+
+
+
+
+2. Swayam – Introduction to Computer Networks & Internet Protocols
+course_difficulty: Beginner
+Link: Swayam – https://www.getyoureducation.net/course/introduction-to-computer-networks-internet-protocols
+
+Description: 15‑week course explaining layers of network architecture, TCP/IP suite, and detailed Internet protocols. Good for students and IT professionals. 
+Skill Tags: TCP/IP, Internet protocols, layered architecture, network design, IP addressing
+
+
+
+
+
+3. Coursera – Introduction to Networking (NVIDIA)
+course_difficulty: Beginner
+Link: https://www.coursera.org/learn/introduction-to-networking-nvidia
+
+Description: Short 2‑module course by NVIDIA covering what networks are, OSI model, TCP/IP, Ethernet forwarding, and basic network components. 
+
+Skill Tags: OSI, TCP/IP, Ethernet, network hardware, data centers
+
+
+
+
+
+4. Udemy – Networking Fundamentals for Absolute Beginners
+course_difficulty: Beginner
+Link: https://www.classcentral.com/course/udemy-networking-fundamentals-for-absolute-beginners-402876 
+Description: A very beginner-friendly course with visual explanations of topologies, IP addressing, subnetting, VLANs, STP, routers, switches, NAT, and wireless networking. 
+Skill Tags: IP routing, subnetting, VLANs, OSPF/RIP routing, switches, firewalls, wireless networking
+
+
+
+
+
+5. Udemy – Networking Concepts for Beginners
+course_difficulty: Beginner
+Link: https://www.classcentral.com/course/udemy-networking-concepts-for-beginners-31912
+Description: Covers the building blocks of modern networks: LAN/WAN types, TCP/UDP, ICMP, DNS, routers, routing protocols, and basic network security. 
+
+Skill Tags: Protocols (TCP/UDP, ICMP), routing, DNS, network architecture, security basics

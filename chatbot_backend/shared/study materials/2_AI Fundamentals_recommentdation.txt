@@ -1,0 +1,124 @@
+1. Microsoft Learn – AI Fundamentals (AI-900)
+course_difficulty: Beginner
+
+Link: https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence/
+
+Description:
+A beginner-friendly introduction to core AI concepts, including types of artificial intelligence, machine learning vs. AI, supervised learning, unsupervised learning, classification, regression, clustering, natural language processing (NLP), computer vision, and responsible AI principles. The course teaches foundational understanding of how AI systems work, how models are trained, evaluated, and deployed, and how cloud-based AI services (Azure Cognitive Services) provide ready-made ML capabilities for vision, language, and decision-making tasks.
+Skill Tags:
+AI fundamentals, 
+artificial intelligence basics, 
+supervised learning, 
+unsupervised learning, 
+NLP basics, 
+computer vision fundamentals, 
+classification, 
+regression, 
+clustering, 
+responsible AI, 
+Azure Cognitive Services, 
+AI ethics, 
+AI workflows.
+
+
+
+
+
+
+2. Google – Introduction to Artificial Intelligence
+course_difficulty: Beginner
+
+Link: https://ai.google/education/
+
+Description:
+An introductory program explaining how AI systems work, covering key foundations such as search algorithms, knowledge representation, rule-based AI, machine learning fundamentals, model training, and evaluation. The course explores real-world applications of AI in image recognition, speech processing, NLP, and recommendation systems. Learners build intuition for AI vs. ML, algorithmic decision-making, and the design of intelligent systems using structured data and neural-network–based models.
+
+Skill Tags:
+Artificial intelligence,
+search algorithms, 
+knowledge representation, 
+rule-based systems, 
+ML foundations, 
+neural networks, 
+AI applications, 
+NLP basics, 
+speech processing, 
+recommendation systems, 
+supervised learning fundamentals.
+
+
+
+
+
+3. IBM – Introduction to Artificial Intelligence
+course_difficulty: Beginner
+
+Link:
+https://www.coursera.org/learn/introduction-to-artificial-intelligence-ibm
+
+Description:
+This course introduces foundational AI concepts such as intelligent agents, expert systems, knowledge graphs, machine learning basics, supervised learning, unsupervised learning, reinforcement learning fundamentals, neural networks, and deep learning awareness. It also covers industry applications of AI in healthcare, finance, robotics, and automation. Learners gain practical understanding of how AI solves classification, prediction, decision-making, and perception tasks.
+
+Skill Tags:
+AI concepts, 
+intelligent agents, 
+expert systems, 
+knowledge graphs, 
+supervised learning basics, 
+unsupervised learning basics, 
+reinforcement learning basics, 
+neural networks, 
+classification, 
+prediction tasks, 
+AI industry applications.
+
+
+
+
+4. Elements of AI (University of Helsinki + Reaktor)
+course_difficulty: Beginner
+
+Link:
+https://www.elementsofai.com/
+
+Description:
+A globally recognized introductory course on AI theory and practical workflows. Topics include machine learning vs. traditional programming, classification models, clustering, probability-based AI, neural networks, optimization, limitations of AI systems, bias, fairness, and responsible AI. Designed to build strong conceptual understanding without requiring deep math or coding, while still covering modern AI capabilities such as pattern recognition, text understanding, and decision-making.
+
+Skill Tags:
+AI literacy, 
+machine learning basics, 
+classification, 
+clustering, 
+neural networks fundamentals, 
+probability-based AI, 
+responsible AI, 
+AI bias, 
+limitations of AI, 
+pattern recognition, 
+decision-making systems.
+
+
+
+
+
+
+5. Stanford – CS221: Artificial Intelligence: Principles and Techniques
+course_difficulty: Intermediate
+
+Link:
+https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU
+
+Description:
+A university-level program covering core AI algorithms, from classical AI (search, planning, constraint satisfaction, Markov decision processes) to machine learning–based approaches. Topics include probabilistic reasoning, supervised learning, unsupervised learning, feature-based representations, reinforcement learning, and decision-making under uncertainty. Provides strong theoretical grounding for understanding how AI systems perceive, learn, and act.
+
+Skill Tags:
+AI algorithms, 
+search algorithms, 
+planning, 
+constraint satisfaction, 
+Markov decision processes (MDPs), 
+probabilistic reasoning, 
+supervised learning, 
+unsupervised learning, 
+reinforcement learning fundamentals, 
+decision-making under uncertainty.

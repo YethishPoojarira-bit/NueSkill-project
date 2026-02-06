@@ -1,0 +1,326 @@
+.title {
+  font-weight: 600 !important;
+  margin-bottom: 24px !important;
+  color: #ffffff !important;
+  text-align: center;
+  font-size: 1.8rem !important;
+  letter-spacing: 0.5px;
+}
+ 
+.question-count-text {
+  color: #9ca3af !important;
+  margin-bottom: 16px !important;
+}
+ 
+.card-wrapper {
+  background-color: #1e293b !important;
+  border-radius: 10px !important;
+  padding: 24px !important;
+  margin-bottom: 24px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+ 
+.question-title {
+  margin-bottom: 16px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  font-size: 1.1rem !important;
+}
+ 
+.option-box {
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #111827 !important;
+  transition: transform 0.15s ease;
+}
+ 
+.option-box-default {
+  border: 2px solid #1e293b;
+}
+ 
+.option-box-correct {
+  border: 2px solid #16a34a;
+}
+ 
+.option-box-incorrect {
+  border: 2px solid #dc2626;
+}
+ 
+.option-text {
+  color: white !important;
+  font-size: 0.95rem !important;
+}
+ 
+.score-box {
+  margin-top: 24px !important;
+  background-color: #111827 !important;
+  padding: 16px !important;
+  border-radius: 8px !important;
+}
+ 
+.score-label {
+  color: #9ca3af !important;
+  font-weight: 600 !important;
+}
+ 
+.score-value {
+  color: white !important;
+  font-size: 1.1rem !important;
+}
+ 
+.response-box {
+  margin-top: 16px !important;
+  background-color: #111827 !important;
+  padding: 16px !important;
+  border-radius: 8px !important;
+}
+ 
+.response-label {
+  color: #9ca3af !important;
+  font-weight: 500 !important;
+}
+ 
+.response-text {
+  color: white !important;
+  line-height: 1.5;
+}
+ 
+.github-link {
+  color: #60a5fa !important;
+  word-break: break-all;
+}
+ 
+.github-link:hover {
+  color: #93c5fd !important;
+}
+ 
+.no-link-text {
+  color: #9ca3af !important;
+  font-style: italic;
+}
+ 
+.input-fields-container {
+  margin-top: 24px !important;
+}
+ 
+.input-field {
+  margin-bottom: 16px !important;
+}
+ 
+.input-field .MuiFilledInput-root {
+  background-color: #111827 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+ 
+.input-field .MuiInputLabel-root {
+  color: #9ca3af !important;
+}
+ 
+.input-field .MuiFormHelperText-root {
+  color: #f87171 !important;
+}
+ 
+.input-field-disabled .MuiInputBase-input.Mui-disabled {
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+}
+ 
+.input-field-disabled .MuiInputLabel-root.Mui-disabled {
+  color: #9ca3af !important;
+}
+ 
+.navigation-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 16px;
+}
+ 
+.spacer-box {
+  flex-grow: 1;
+}
+ 
+.previous-button {
+  background-color: transparent !important;
+  color: #60a5fa !important;
+  border: 1px solid #60a5fa !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+}
+ 
+.previous-button:hover {
+  background-color: #1e293b !important;
+  border-color: #60a5fa !important;
+}
+ 
+.next-button {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+}
+ 
+.next-button:hover {
+  background-color: #2563eb !important;
+}
+ 
+.submit-button {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+}
+ 
+.submit-button:hover {
+  background-color: #2563eb !important;
+}
+ 
+.submit-button-disabled {
+  background-color: #374151 !important;
+  color: #9ca3af !important;
+  cursor: not-allowed !important;
+  opacity: 0.7 !important;
+  pointer-events: none !important;
+}
+ 
+.submit-button-disabled:hover {
+  background-color: #374151 !important;
+}
+ 
+.dialog-paper {
+  background-color: #1e293b !important;
+  color: #ffffff !important;
+  border-radius: 12px !important;
+  min-width: 400px !important;
+}
+ 
+.dialog-title {
+  font-weight: 600 !important;
+  color: #ffffff !important;
+}
+ 
+.dialog-actions {
+  justify-content: flex-end;
+  padding: 16px !important;
+}
+ 
+.dialog-actions button {
+  text-transform: none !important;
+  font-weight: 500 !important;
+}
+ 
+.discard-button {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+ 
+.discard-button:hover {
+  background-color: #b91c1c !important;
+}
+ 
+.save-draft-button {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+}
+ 
+.save-draft-button:hover {
+  background-color: #2563eb !important;
+}
+ 
+ 
+.loading-text {
+  color: white !important;
+  text-align: center;
+  margin-top: 32px !important;
+}
+ 
+.error-text {
+  color: #f87171 !important;
+  text-align: center;
+  margin-top: 32px !important;
+}
+ 
+.input-field input[type="number"]::-webkit-outer-spin-button,
+.input-field input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+ 
+.input-field input[type="number"] {
+  -moz-appearance: textfield;
+}
+ 
+ 
+ 
+ 
+.back-button-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+ 
+.back-to-queue-button,
+.back-to-queue-button.MuiButton-root {
+  color: #60a5fa !important;
+  border-color: #60a5fa !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+ 
+.back-to-queue-button:hover,
+.back-to-queue-button.MuiButton-root:hover {
+  background-color: rgba(96, 165, 250, 0.08) !important;
+  border-color: #60a5fa !important;
+}
+ 
+.dialog-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+ 
+.dialog-close-button,
+.dialog-close-button.MuiIconButton-root {
+  color: #9ca3af !important;
+  padding: 4px !important;
+  margin-left: auto !important;
+}
+ 
+.dialog-close-button:hover,
+.dialog-close-button.MuiIconButton-root:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+ 
+.dialog-close-button svg {
+  font-size: 1.5rem !important;
+}
+
+.feedback-input-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.generate-feedback-button {
+  border-color: #60a5fa !important;
+  color: #60a5fa !important;
+  align-self: flex-start;
+  transition: all 0.3s ease;
+}
+
+.generate-feedback-button:hover:not(:disabled) {
+  background-color: #60a5fa !important;
+  color: #ffffff !important;
+  border-color: #60a5fa !important;
+}
+
+.generate-feedback-button:disabled {
+  border-color: #4b5563 !important;
+  color: #4b5563 !important;
+  opacity: 0.5 !important;
+}

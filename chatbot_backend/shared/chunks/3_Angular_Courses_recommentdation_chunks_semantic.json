@@ -1,0 +1,226 @@
+[
+  {
+    "content": "1. Angular – Official Angular Tutorial (angular.dev)\ncourse_difficulty: Beginner\n\nLink:\nhttps://angular.dev/tutorials/learn-angular\n\nDescription:\nA beginner-friendly, hands-on introduction to modern Angular using the official Angular documentation. The course walks learners through building a complete Angular application using standalone components, TypeScript, Angular CLI, templates, reactivity with Signals, and dependency injection. It explains component-driven architecture, routing, form handling, HTTP communication, and best practices for scalable frontend development. Designed for learners with basic JavaScript/TypeScript knowledge.\n\nSkill Tags:\nAngular fundamentals,\nTypeScript basics,\ncomponents & templates,\ndata binding,\nAngular Signals,\ndependency injection,\nrouting,\nservices,\nforms (template-driven & reactive),\nHTTP client,\nAngular CLI,\nfrontend architecture.\n",
+    "metadata": {
+      "chunk_id": "f3_Angular_Courses_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\3_Angular_Courses_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T19:58:22.615239Z",
+      "headings": [],
+      "links": [
+        "https://angular.dev/tutorials/learn-angular"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "beginner",
+        "Beginner",
+        "basic"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "Angular CLI",
+        "components",
+        "dependency injection",
+        "routing",
+        "forms",
+        "HTTP client",
+        "reactivity",
+        "frontend development"
+      ],
+      "summary": "1. Angular – Official Angular Tutorial (angular.dev)\ncourse_difficulty: Beginner\n\nLink:\nhttps://angular.dev/tutorials/learn-angular\n\nDescription:\nA beginner-friendly, hands-on introduction to modern Angular using the official Angular documentation. The course walks learners through building a comple",
+      "word_count": 97,
+      "char_count": 881,
+      "course_title": "Beginner\n\nLink:\nhttps://angular.dev/tutorials/learn-angular\n\nDescription:\nA beginner-friendly, hands-on introduction to modern Angular using the official Angular documentation. The course walks learners through building a complete Angular application using standalone components, TypeScript, Angular CLI, templates, reactivity with Signals, and dependency injection. It explains component-driven architecture, routing, form handling, HTTP communication, and best practices for scalable frontend development. Designed for learners with basic JavaScript/TypeScript knowledge.\n\nSkill Tags:\nAngular fundamentals,\nTypeScript basics,\ncomponents & templates,\ndata binding,\nAngular Signals,\ndependency injection,\nrouting,\nservices,\nforms (template-driven & reactive),\nHTTP client,\nAngular CLI,\nfrontend architecture.",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "Angular – Official Angular Tutorial (angular.dev)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "2. FreeCodeCamp – Full Angular Course (YouTube)\n\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=AAu8bjj6-UI\n\nDescription:\nA complete crash course for beginners, explaining Angular's core building blocks with practical examples. Covers setting up Angular with CLI, creating components, data binding, directives, pipes, services, dependency injection, routing, and API integration. The course includes building functional projects to understand real-world usage.\n\nSkill Tags:\nAngular basics,\ncomponents & directives,\npipes,\nrouting,\nservices & DI,\ntwo-way data binding,\nHTTP requests,\nproject-based Angular,\nfrontend app structure,\nstate handling.\n",
+    "metadata": {
+      "chunk_id": "f3_Angular_Courses_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\3_Angular_Courses_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T19:58:25.680984Z",
+      "headings": [],
+      "links": [
+        "https://www.youtube.com/watch?v=AAu8bjj6-UI"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Beginner"
+      ],
+      "course_difficulty": "Beginner",
+      "sources": [],
+      "keywords": [
+        "Angular",
+        "CLI",
+        "components",
+        "directives",
+        "data binding",
+        "services",
+        "dependency injection",
+        "routing",
+        "API integration",
+        "project-based learning"
+      ],
+      "summary": "2. FreeCodeCamp – Full Angular Course (YouTube)\n\ncourse_difficulty: Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=AAu8bjj6-UI\n\nDescription:\nA complete crash course for beginners, explaining Angular's core building blocks with practical examples. Covers setting up Angular with CLI, creating compone",
+      "word_count": 79,
+      "char_count": 666,
+      "course_title": "Beginner\n\nLink:\nhttps://www.youtube.com/watch?v=AAu8bjj6-UI\n\nDescription:\nA complete crash course for beginners, explaining Angular's core building blocks with practical examples. Covers setting up Angular with CLI, creating components, data binding, directives, pipes, services, dependency injection, routing, and API integration. The course includes building functional projects to understand real-world usage.\n\nSkill Tags:\nAngular basics,\ncomponents & directives,\npipes,\nrouting,\nservices & DI,\ntwo-way data binding,\nHTTP requests,\nproject-based Angular,\nfrontend app structure,\nstate handling.",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "FreeCodeCamp – Full Angular Course (YouTube)\n\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "3. Coursera – Single Page Web Applications with AngularJS (by Johns Hopkins University)\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.coursera.org/learn/single-page-web-apps-with-angularjs\n\nDescription:\nThough focused on AngularJS (older version), this course builds strong foundational understanding of how Angular architecture works. It covers components, controllers, directives, dependency injection, services, single-page application structure, routing, and client–server communication. It's helpful for understanding Angular’s evolution and MVC-style frontend design.\n\nSkill Tags:\nSPA fundamentals,\nAngularJS basics,\nMVC pattern,\nrouting,\nservices,\nHTTP communication,\ndirectives,\ndependency injection.\n",
+    "metadata": {
+      "chunk_id": "f3_Angular_Courses_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\3_Angular_Courses_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T19:58:28.241822Z",
+      "headings": [],
+      "links": [
+        "https://www.coursera.org/learn/single-page-web-apps-with-angularjs"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "AngularJS",
+        "single-page applications",
+        "MVC pattern",
+        "routing",
+        "directives",
+        "dependency injection",
+        "services",
+        "client-server communication",
+        "frontend design",
+        "web application architecture."
+      ],
+      "summary": "3. Coursera – Single Page Web Applications with AngularJS (by Johns Hopkins University)\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.coursera.org/learn/single-page-web-apps-with-angularjs\n\nDescription:\nThough focused on AngularJS (older version), this course builds strong foundational understa",
+      "word_count": 75,
+      "char_count": 714,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.coursera.org/learn/single-page-web-apps-with-angularjs\n\nDescription:\nThough focused on AngularJS (older version), this course builds strong foundational understanding of how Angular architecture works. It covers components, controllers, directives, dependency injection, services, single-page application structure, routing, and client–server communication. It's helpful for understanding Angular’s evolution and MVC-style frontend design.\n\nSkill Tags:\nSPA fundamentals,\nAngularJS basics,\nMVC pattern,\nrouting,\nservices,\nHTTP communication,\ndirectives,\ndependency injection.",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "Coursera – Single Page Web Applications with AngularJS (by Johns Hopkins University)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "4. Udemy – Angular The Complete Guide (by Maximilian Schwarzmüller)\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.udemy.com/course/the-complete-guide-to-angular-2/\n\nDescription:\nOne of the most popular, in-depth Angular courses covering everything from beginner to advanced. Learners explore Angular architecture, TypeScript, templates, directives, using services, routing, reactive forms, Angular modules, RxJS Observables, state management, lazy loading, and deploying Angular applications. Includes several advanced real-world projects.\n\nSkill Tags:\nAngular architecture,\nTypeScript deep dive,\nadvanced components,\npipes & directives,\nrouting & guards,\nreactive forms,\nRxJS Observables,\nstate management,\nlazy loading modules,\nHTTP data handling,\ndeployment.\n",
+    "metadata": {
+      "chunk_id": "f3_Angular_Courses_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\3_Angular_Courses_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T19:58:30.479554Z",
+      "headings": [],
+      "links": [
+        "https://www.udemy.com/course/the-complete-guide-to-angular-2/"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate",
+        "advanced",
+        "beginner"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "reactive forms",
+        "state management",
+        "lazy loading",
+        "HTTP handling",
+        "directives",
+        "routing",
+        "deployment"
+      ],
+      "summary": "4. Udemy – Angular The Complete Guide (by Maximilian Schwarzmüller)\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.udemy.com/course/the-complete-guide-to-angular-2/\n\nDescription:\nOne of the most popular, in-depth Angular courses covering everything from beginner to advanced. Learners explore Ang",
+      "word_count": 86,
+      "char_count": 767,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.udemy.com/course/the-complete-guide-to-angular-2/\n\nDescription:\nOne of the most popular, in-depth Angular courses covering everything from beginner to advanced. Learners explore Angular architecture, TypeScript, templates, directives, using services, routing, reactive forms, Angular modules, RxJS Observables, state management, lazy loading, and deploying Angular applications. Includes several advanced real-world projects.\n\nSkill Tags:\nAngular architecture,\nTypeScript deep dive,\nadvanced components,\npipes & directives,\nrouting & guards,\nreactive forms,\nRxJS Observables,\nstate management,\nlazy loading modules,\nHTTP data handling,\ndeployment.",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "Udemy – Angular The Complete Guide (by Maximilian Schwarzmüller)\ncourse_difficulty"
+    }
+  },
+  {
+    "content": "5. Pluralsight – Angular Fundamentals\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.pluralsight.com/courses/angular-fundamentals\n\nDescription:\nA structured course that explains core Angular concepts required for professional development. It teaches component lifecycle, data flows, dependency injection system, change detection, forms, routing, and API communication. Great for developers aiming to understand Angular’s internal mechanisms and enterprise coding standards.\n\nSkill Tags:\nAngular design patterns,\ncomponent lifecycle,\nchange detection,\nDI system,\nrouting & modules,\nHTTP client,\nreactive programming,\nforms (template + reactive),\nenterprise Angular patterns.\n",
+    "metadata": {
+      "chunk_id": "f3_Angular_Courses_recommentdation_txt_chunk_5",
+      "source_file": ".\\study materials\\3_Angular_Courses_recommentdation.txt",
+      "chunk_index": 5,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T19:58:32.905313Z",
+      "headings": [],
+      "links": [
+        "https://www.pluralsight.com/courses/angular-fundamentals"
+      ],
+      "markdown_links": [],
+      "course_titles": [
+        "Link",
+        "Description",
+        "Skill Tags"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [],
+      "keywords": [
+        "Angular",
+        "component lifecycle",
+        "dependency injection",
+        "change detection",
+        "routing",
+        "HTTP client",
+        "reactive programming",
+        "forms",
+        "enterprise patterns",
+        "Angular design patterns"
+      ],
+      "summary": "5. Pluralsight – Angular Fundamentals\ncourse_difficulty: Intermediate\n\nLink:\nhttps://www.pluralsight.com/courses/angular-fundamentals\n\nDescription:\nA structured course that explains core Angular concepts required for professional development. It teaches component lifecycle, data flows, dependency in",
+      "word_count": 76,
+      "char_count": 678,
+      "course_title": "Intermediate\n\nLink:\nhttps://www.pluralsight.com/courses/angular-fundamentals\n\nDescription:\nA structured course that explains core Angular concepts required for professional development. It teaches component lifecycle, data flows, dependency injection system, change detection, forms, routing, and API communication. Great for developers aiming to understand Angular’s internal mechanisms and enterprise coding standards.\n\nSkill Tags:\nAngular design patterns,\ncomponent lifecycle,\nchange detection,\nDI system,\nrouting & modules,\nHTTP client,\nreactive programming,\nforms (template + reactive),\nenterprise Angular patterns.",
+      "course_type": "individual_course",
+      "course_number": "5",
+      "course_institution": "Pluralsight – Angular Fundamentals\ncourse_difficulty"
+    }
+  }
+]

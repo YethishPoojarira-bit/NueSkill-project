@@ -1,0 +1,136 @@
+
+.ars-container {
+  padding: 32px;
+  min-height: 100vh;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+
+.ars-header-card {
+  margin-bottom: 24px;
+  padding: 24px;
+  background-color: #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ars-header-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  
+}
+
+
+.ars-header-chips {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ars-chip {
+  border: 1px solid #3b82f6;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+.ars-chip.success {
+  border-color: #22c55e;
+  color: #22c55e;
+}
+
+.ars-loading-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.ars-error-text {
+  color: #f87171;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+.ars-question-block {
+  margin-bottom: 32px;
+}
+
+
+.ars-question-title {
+  color: #fff;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+
+.ars-box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  color: #e2e8f0;
+  max-height: 150px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #64748b #1e293b;
+  position: relative;
+  scroll-behavior: smooth;
+}
+
+
+.ars-box::-webkit-scrollbar {
+  width: 6px;
+}
+.ars-box::-webkit-scrollbar-thumb {
+  background: #64748b;
+  border-radius: 8px;
+}
+.ars-box::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+.ars-box::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 20px;
+  background: linear-gradient(to bottom, transparent, #1e293b);
+  pointer-events: none;
+}
+
+
+.label-text {
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 6px;
+  display: block;
+  font-size: 0.95rem;
+}
+
+.content-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #f1f5f9;
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+
+.ars-score-text {
+  color: #38bdf8;
+  text-align: right;
+  font-weight: bold;
+  margin-top: 8px;
+}

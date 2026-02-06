@@ -1,0 +1,134 @@
+1. Microsoft Learn – Azure Fundamentals (AZ‑900) Learning Path
+course_difficulty: Beginner
+
+Link:
+https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/
+
+Description:
+A foundational self‑paced learning path by Microsoft covering core cloud concepts, the architecture of Microsoft Azure, core Azure services (compute, storage, networking), identity, governance, and cost management. Ideal for beginners with little to no cloud background.
+
+Skill Tags:
+cloud concepts, 
+Azure services, 
+compute & storage, 
+networking fundamentals, 
+identity & access, 
+Azure governance, 
+cost & billing
+
+
+
+
+
+2. Coursera – Introduction to Microsoft Azure Cloud Services
+course_difficulty: Beginner
+
+Link:
+https://www.coursera.org/learn/microsoft-azure-cloud-services
+
+Description:
+A beginner‑level Coursera course offered by Microsoft that runs ~9 hours. Covers the fundamentals of Azure: cloud benefits, core services, compute, storage, networking, databases, virtual machines, and networking in Azure. Good for getting a broad overview of Azure cloud services.
+
+Skill Tags:
+Azure fundamentals, 
+cloud computing, 
+virtual machines, 
+networking, 
+database services, 
+storage options, 
+cloud infrastructure
+
+
+
+
+3. Microsoft Learn – Azure Administrator (AZ‑104) Training Course
+course_difficulty: Intermediate
+
+Link:
+https://learn.microsoft.com/en-us/training/courses/az-104t00
+
+Description:
+An intermediate‑level training course for the role of Azure Administrator. It covers managing Azure subscriptions and identities, implementing storage solutions, deploying and managing virtual machines, networking, monitoring, backup, and governance in Azure. Great for IT professionals moving from basic cloud concepts to hands‑on administration of Azure.
+
+Skill Tags:
+Azure identities & governance, 
+storage implementation, 
+compute resources (VMs), 
+virtual networking, 
+monitoring & backup, 
+Azure administration
+
+
+
+
+
+4. Microsoft Learn – AZ‑305: Design Infrastructure Solutions (Azure Architect)
+course_difficulty: Advanced
+
+Link:
+https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/
+ 
+Microsoft Learn
+
+Description:
+A learning path aimed at Azure Solution Architects. Covers design of compute, applications, networking, and migration solutions. You’ll learn how to design cloud infrastructure in Azure, architect applications, plan for networking, and design migration strategies. 
+Microsoft Learn
+
+Skill Tags:
+Infrastructure architecture, 
+compute design, 
+app architecture, 
+virtual networks, 
+migration planning, 
+cloud design patterns
+
+
+
+
+
+5. Microsoft Learn – AZ‑400: Design and Implement Microsoft DevOps Solutions
+course_difficulty: Advanced
+
+Link:
+https://learn.microsoft.com/en-us/training/courses/az-400t00
+ 
+Microsoft Learn
+
+Description:
+Focused on the DevOps role in Azure. Teaches how to plan for DevOps transformation, use source control (Git), set up CI/CD pipelines, container build strategies, release management, infrastructure as code, and feedback loops. Good for those preparing for the AZ-400 certification. 
+Microsoft Learn
++1
+
+Skill Tags:
+DevOps practices, 
+CI/CD, 
+Git, 
+Azure Pipelines, 
+containerization, 
+infrastructure as code, 
+release strategy, 
+feedback automation
+
+
+
+
+
+6. Microsoft Learn – AZ‑500: Secure Compute, Storage, and Databases
+course_difficulty: Intermediate
+
+Link:
+https://learn.microsoft.com/en-us/training/paths/secure-compute-storage-databases/
+ 
+Microsoft Learn
+
+Description:
+A security-focused learning path covering how to secure compute resources, storage, and databases in Azure. Topics include encryption, access control, advanced security, and database protection to help you defend against threats. 
+Microsoft Learn
+
+Skill Tags:
+security engineering, 
+compute security, 
+data encryption, 
+storage security, 
+database protection, 
+Azure Key Vault

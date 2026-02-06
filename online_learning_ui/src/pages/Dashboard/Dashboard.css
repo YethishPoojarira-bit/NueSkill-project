@@ -1,0 +1,183 @@
+.dashboard-root {
+  width: 100%;
+  min-height: 100vh;
+  color: #ffffff !important;
+  padding: 32px;
+  background-color: #0f1e36 !important;
+}
+
+.dashboard-header-title {
+  font-weight: bold !important;
+  color: #ffffff !important;
+  margin-bottom: 8px !important;
+}
+
+.dashboard-header-subtitle {
+  color: #a0aec0 !important;
+  margin-bottom: 24px !important;
+}
+
+.dashboard-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  background-color: #1b2a3c !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  margin-bottom: 32px !important;
+}
+
+@media (min-width: 600px) {
+  .dashboard-card {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
+.search-input {
+  flex: 1 1 100%;
+  min-width: 100%;
+}
+
+@media (min-width: 600px) {
+  .search-input {
+    flex: 1 1 50%;
+    min-width: 300px;
+  }
+}
+
+@media (min-width: 900px) {
+  .search-input {
+    flex: 1 1 40%;
+  }
+}
+
+.search-input .MuiOutlinedInput-root input {
+  color: #ffffff !important;
+  background-color: #0c1b2a !important;
+  border-radius: 8px !important;
+}
+
+.search-input .MuiOutlinedInput-root fieldset {
+  border-color: #a0aec0 !important;
+}
+
+.search-input .MuiOutlinedInput-root:hover fieldset {
+  border-color: #ff4d00 !important;
+}
+
+.search-input .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #ff4d00 !important;
+}
+
+.dropdown-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  flex: 1 1 100%;
+  min-width: 100%;
+}
+
+@media (min-width: 600px) {
+  .dropdown-container {
+    flex-direction: row;
+    gap: 24px;
+    flex: 1 1 50%;
+    min-width: 300px;
+  }
+}
+
+@media (min-width: 900px) {
+  .dropdown-container {
+    flex: 1 1 60%;
+  }
+}
+
+.dropdown {
+  flex: 1;
+  min-width: 100%;
+}
+
+@media (min-width: 600px) {
+  .dropdown {
+    min-width: 200px;
+  }
+}
+
+.dropdown .MuiInputBase-root {
+  background-color: #1c2230 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  height: 3.4rem !important;
+}
+
+.dropdown .MuiOutlinedInput-notchedOutline {
+  border-color: #2e3b55 !important;
+}
+
+.dropdown:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #ff4d00 !important;
+}
+
+.dropdown.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #ff4d00 !important;
+}
+
+.input-label {
+  color: #a0aec0 !important;
+}
+
+.dropdown-menu-paper {
+  background-color: #1b2a3c !important;
+  color: #fff !important;
+}
+
+.dropdown-menu-paper .MuiMenuItem-root {
+  color: #fff !important;
+}
+
+.dropdown-menu-paper .MuiMenuItem-root:hover {
+  background-color: rgba(255, 77, 0, 0.1) !important;
+}
+
+.pagination {
+  align-items: center;
+  margin-top: 32px !important;
+  margin-bottom: 32px !important;
+}
+
+.pagination .MuiPaginationItem-root {
+  color: #ffffff !important;
+}
+
+.pagination .Mui-selected {
+  background-color: #ff4d00 !important;
+  color: #fff !important;
+}
+
+.loading-box {
+  text-align: center;
+  margin-top: 40px !important;
+}
+
+.loading-text {
+  margin-top: 16px !important;
+  color: #a0aec0 !important;
+}
+
+.error-text {
+  color: #ff4d00 !important;
+  margin-top: 24px !important;
+  text-align: center;
+}
+
+.no-data-text {
+  margin-top: 24px !important;
+  text-align: center;
+  color: #a0aec0 !important;
+}

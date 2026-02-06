@@ -1,0 +1,117 @@
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - chatbot_backend/**
+
+pool:
+  vmImage: "ubuntu-latest"
+
+variables:
+  - group: "Chatbot ENV Variables"
+  - name: pythonVersion
+    value: "3.11"
+  - name: AZURE_WEB_APP
+    value: "neuskill-chatbot" # Web App name in Azure
+
+steps:
+  # 1. Checkout code
+  - checkout: self
+
+  # 2. Set up Python
+  - task: UsePythonVersion@0
+    inputs:
+      versionSpec: "$(pythonVersion)"
+      addToPath: true
+
+  # 3. Install dependencies
+  - script: |
+      python -m pip install --upgrade pip
+      pip install -r chatbot_backend/requirements.txt
+    displayName: "Install dependencies"
+
+  # 4. Archive files for deployment
+  - task: ArchiveFiles@2
+    inputs:
+      rootFolderOrFile: "$(System.DefaultWorkingDirectory)/chatbot_backend"
+      includeRootFolder: false
+      archiveType: "zip"
+      archiveFile: "$(Build.ArtifactStagingDirectory)/app.zip"
+      replaceExistingArchive: true
+
+  # 5. Publish artifact
+  - task: PublishBuildArtifacts@1
+    inputs:
+      pathToPublish: "$(Build.ArtifactStagingDirectory)"
+      artifactName: "drop"
+      publishLocation: "Container"
+
+  # 6. Deploy to Azure Web App
+  - task: AzureWebApp@1
+    inputs:
+      azureSubscription: "PythonAgentWebApp"
+      appName: "$(AZURE_WEB_APP)"
+      package: "$(Build.ArtifactStagingDirectory)/app.zip"
+      startUpCommand: "python -m uvicorn main:app --host 0.0.0.0 --port 8000"
+
+  # 7. Configure Environment Variables
+  - task: AzureAppServiceSettings@1
+    displayName: "Set Environment Variables"
+    inputs:
+      azureSubscription: "PythonAgentWebApp"
+      appName: "$(AZURE_WEB_APP)"
+      appSettings: |
+        [
+          {
+            "name": "BACKEND_API_URL",
+            "value": "$(BACKEND_API_URL)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_ENDPOINT",
+            "value": "$(AZURE_OPENAI_ENDPOINT)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_KEY",
+            "value": "$(AZURE_OPENAI_KEY)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_SUBSCRIPTION_KEY",
+            "value": "$(AZURE_OPENAI_SUBSCRIPTION_KEY)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_API_VERSION",
+            "value": "$(AZURE_OPENAI_API_VERSION)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_MODEL_NAME",
+            "value": "$(AZURE_OPENAI_MODEL_NAME)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_OPENAI_DEPLOYMENT",
+            "value": "$(AZURE_OPENAI_DEPLOYMENT)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_SEARCH_ENDPOINT",
+            "value": "$(AZURE_SEARCH_ENDPOINT)",
+            "slotSetting": false
+          },
+          {
+            "name": "AZURE_SEARCH_API_KEY",
+            "value": "$(AZURE_SEARCH_API_KEY)",
+            "slotSetting": false
+          },
+          {
+            "name": "LANGSMITH_API_KEY",
+            "value": "$(LANGSMITH_API_KEY)",
+            "slotSetting": false
+          }
+        ]

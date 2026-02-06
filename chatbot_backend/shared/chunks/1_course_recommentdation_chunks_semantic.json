@@ -1,0 +1,247 @@
+[
+  {
+    "content": "1. MIT 6.S191: Introduction to Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/watch?v=ErnWZxJovaM](https://www.youtube.com/watch?v=ErnWZxJovaM)\nSource: MIT OpenCourseWare\nDescription:\nThis advanced machine learning course focuses on deep learning techniques used in modern supervised learning, unsupervised learning, and reinforcement learning systems. It covers neural networks, perceptrons, activation functions, forward propagation, backpropagation, and optimization algorithms. Learners study convolutional neural networks (CNNs) for image-based machine learning tasks, recurrent neural networks (RNNs/LSTMs/GRUs) for sequence-based machine learning tasks, and transformer models for NLP-based machine learning tasks. The course also covers generative deep learning (GANs, VAEs), clustering-based unsupervised learning, and deep reinforcement learning. Includes hands-on TensorFlow labs, data preprocessing, feature engineering, model evaluation, and regularization techniques.\n\nMachine learning foundations, neural network architectures\nSupervised learning workflow & classification models\nUnsupervised learning, clustering, generative modelling\nBackpropagation & optimization (SGD, Adam)\nCNNs for computer vision machine learning\nRNNs & sequence modeling for NLP machine learning\nTransformers, attention, large language models\nDeep reinforcement learning algorithms\nTensorFlow-based machine learning labs\n",
+    "metadata": {
+      "chunk_id": "f1_course_recommentdation_txt_chunk_1",
+      "source_file": ".\\study materials\\1_course_recommentdation.txt",
+      "chunk_index": 1,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T18:30:23.753977Z",
+      "headings": [],
+      "links": [
+        "https://www.youtube.com/watch?v=ErnWZxJovaM](https://www.youtube.com/watch?v=ErnWZxJovaM"
+      ],
+      "markdown_links": [
+        {
+          "text": "https://www.youtube.com/watch?v=ErnWZxJovaM",
+          "url": "https://www.youtube.com/watch?v=ErnWZxJovaM"
+        }
+      ],
+      "course_titles": [
+        "Description"
+      ],
+      "difficulty_levels": [
+        "advanced",
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [
+        "MIT OpenCourseWare"
+      ],
+      "keywords": [
+        "Deep Learning",
+        "Neural Networks",
+        "CNNs",
+        "RNNs",
+        "Transformers",
+        "TensorFlow",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Backpropagation",
+        "Reinforcement Learning"
+      ],
+      "summary": "1. MIT 6.S191: Introduction to Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/watch?v=ErnWZxJovaM](https://www.youtube.com/watch?v=ErnWZxJovaM)\nSource: MIT OpenCourseWare\nDescription:\nThis advanced machine learning course focuses on deep learning techniques used in modern ",
+      "word_count": 155,
+      "char_count": 1438,
+      "course_title": "Introduction to Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/watch?v=ErnWZxJovaM](https://www.youtube.com/watch?v=ErnWZxJovaM)\nSource: MIT OpenCourseWare\nDescription:\nThis advanced machine learning course focuses on deep learning techniques used in modern supervised learning, unsupervised learning, and reinforcement learning systems. It covers neural networks, perceptrons, activation functions, forward propagation, backpropagation, and optimization algorithms. Learners study convolutional neural networks (CNNs) for image-based machine learning tasks, recurrent neural networks (RNNs/LSTMs/GRUs) for sequence-based machine learning tasks, and transformer models for NLP-based machine learning tasks. The course also covers generative deep learning (GANs, VAEs), clustering-based unsupervised learning, and deep reinforcement learning. Includes hands-on TensorFlow labs, data preprocessing, feature engineering, model evaluation, and regularization techniques.\n\nMachine learning foundations, neural network architectures\nSupervised learning workflow & classification models\nUnsupervised learning, clustering, generative modelling\nBackpropagation & optimization (SGD, Adam)\nCNNs for computer vision machine learning\nRNNs & sequence modeling for NLP machine learning\nTransformers, attention, large language models\nDeep reinforcement learning algorithms\nTensorFlow-based machine learning labs",
+      "course_type": "individual_course",
+      "course_number": "1",
+      "course_institution": "MIT 6.S191"
+    }
+  },
+  {
+    "content": "2. Stanford CS230: Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)\nDescription:\nStanford CS230 is an advanced machine learning and deep learning course that teaches the end-to-end process of building real-world supervised learning and unsupervised learning systems. Topics include neural networks, gradient descent optimization, regularization, hyperparameter tuning, and the full machine learning model development pipeline. Learners build CNNs for computer vision machine learning tasks, RNNs/LSTMs/GRUs for sequential machine learning, and transformer-based deep learning for NLP. The course includes transfer learning, representation learning, generative deep learning models, and adversarial machine learning robustness. Strong emphasis on classification, regression, model evaluation, clustering, and deployment-ready machine learning workflows.\n\nSupervised learning & neural network training\nUnsupervised learning & representation learning\nCNNs for visual machine learning tasks\nRNNs, LSTMs, GRUs for sequence learning\nTransformers for advanced machine learning in NLP\nGANs & adversarial machine learning\nModel tuning: learning rate, batch size, regularization\nTransfer learning & embeddings\nMachine learning deployment and error analysis\n",
+    "metadata": {
+      "chunk_id": "f1_course_recommentdation_txt_chunk_2",
+      "source_file": ".\\study materials\\1_course_recommentdation.txt",
+      "chunk_index": 2,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T18:30:26.760739Z",
+      "headings": [],
+      "links": [
+        "https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X"
+      ],
+      "markdown_links": [
+        {
+          "text": "https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+          "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X"
+        }
+      ],
+      "course_titles": [
+        "Description"
+      ],
+      "difficulty_levels": [
+        "advanced",
+        "Advanced"
+      ],
+      "course_difficulty": "Advanced",
+      "sources": [],
+      "keywords": [
+        "Deep Learning",
+        "Neural Networks",
+        "CNNs",
+        "RNNs",
+        "LSTMs",
+        "Transformers",
+        "Transfer Learning",
+        "Adversarial Machine Learning",
+        "Model Evaluation",
+        "Supervised Learning"
+      ],
+      "summary": "2. Stanford CS230: Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)\nDescription:\nStanford CS230 is an advanced machine learning and deep learning cours",
+      "word_count": 154,
+      "char_count": 1396,
+      "course_title": "Deep Learning\ncourse_difficulty: Advanced\n\nLink: [https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X](https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X)\nDescription:\nStanford CS230 is an advanced machine learning and deep learning course that teaches the end-to-end process of building real-world supervised learning and unsupervised learning systems. Topics include neural networks, gradient descent optimization, regularization, hyperparameter tuning, and the full machine learning model development pipeline. Learners build CNNs for computer vision machine learning tasks, RNNs/LSTMs/GRUs for sequential machine learning, and transformer-based deep learning for NLP. The course includes transfer learning, representation learning, generative deep learning models, and adversarial machine learning robustness. Strong emphasis on classification, regression, model evaluation, clustering, and deployment-ready machine learning workflows.\n\nSupervised learning & neural network training\nUnsupervised learning & representation learning\nCNNs for visual machine learning tasks\nRNNs, LSTMs, GRUs for sequence learning\nTransformers for advanced machine learning in NLP\nGANs & adversarial machine learning\nModel tuning: learning rate, batch size, regularization\nTransfer learning & embeddings\nMachine learning deployment and error analysis",
+      "course_type": "individual_course",
+      "course_number": "2",
+      "course_institution": "Stanford CS230"
+    }
+  },
+  {
+    "content": "3. freeCodeCamp: Machine Learning with Python\ncourse_difficulty: Intermediate\n\nLink: [https://www.freecodecamp.org/learn/machinelearningwithpython](https://www.freecodecamp.org/learn/machinelearningwithpython)\nSource: freeCodeCamp\nDescription:\nA practical, project-based machine learning course focusing on supervised learning, unsupervised learning, classification, regression, clustering, and neural networks using Python. Learners implement algorithms with scikit-learn and TensorFlow, perform data preprocessing, feature engineering, normalization, dimensionality reduction (PCA), and evaluate models using common machine learning metrics (accuracy, precision, recall, F1-score). Includes hands-on development of machine learning pipelines, clustering-based similarity models, and neural network training.\n\nData preprocessing, feature engineering, normalisation\nModel evaluation metrics (accuracy, F1, confusion matrices)\nCrossvalidation, train/test splitting\nSupervised learning: classification & regression\nMachine learning model evaluation & metrics\nData preprocessing & feature scaling\nNeural networks with TensorFlow\nsklearn pipelines, cross-validation, train/test splits\nHands-on machine learning projects\n",
+    "metadata": {
+      "chunk_id": "f1_course_recommentdation_txt_chunk_3",
+      "source_file": ".\\study materials\\1_course_recommentdation.txt",
+      "chunk_index": 3,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T18:30:29.965061Z",
+      "headings": [],
+      "links": [
+        "https://www.freecodecamp.org/learn/machinelearningwithpython](https://www.freecodecamp.org/learn/machinelearningwithpython"
+      ],
+      "markdown_links": [
+        {
+          "text": "https://www.freecodecamp.org/learn/machinelearningwithpython",
+          "url": "https://www.freecodecamp.org/learn/machinelearningwithpython"
+        }
+      ],
+      "course_titles": [
+        "Description"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [
+        "freeCodeCamp"
+      ],
+      "keywords": [
+        "Machine Learning",
+        "Python",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "scikit-learn",
+        "TensorFlow",
+        "Data Preprocessing",
+        "Neural Networks",
+        "Model Evaluation",
+        "Feature Engineering"
+      ],
+      "summary": "3. freeCodeCamp: Machine Learning with Python\ncourse_difficulty: Intermediate\n\nLink: [https://www.freecodecamp.org/learn/machinelearningwithpython](https://www.freecodecamp.org/learn/machinelearningwithpython)\nSource: freeCodeCamp\nDescription:\nA practical, project-based machine learning course focus",
+      "word_count": 119,
+      "char_count": 1216,
+      "course_title": "Machine Learning with Python\ncourse_difficulty: Intermediate\n\nLink: [https://www.freecodecamp.org/learn/machinelearningwithpython](https://www.freecodecamp.org/learn/machinelearningwithpython)\nSource: freeCodeCamp\nDescription:\nA practical, project-based machine learning course focusing on supervised learning, unsupervised learning, classification, regression, clustering, and neural networks using Python. Learners implement algorithms with scikit-learn and TensorFlow, perform data preprocessing, feature engineering, normalization, dimensionality reduction (PCA), and evaluate models using common machine learning metrics (accuracy, precision, recall, F1-score). Includes hands-on development of machine learning pipelines, clustering-based similarity models, and neural network training.\n\nData preprocessing, feature engineering, normalisation\nModel evaluation metrics (accuracy, F1, confusion matrices)\nCrossvalidation, train/test splitting\nSupervised learning: classification & regression\nMachine learning model evaluation & metrics\nData preprocessing & feature scaling\nNeural networks with TensorFlow\nsklearn pipelines, cross-validation, train/test splits\nHands-on machine learning projects",
+      "course_type": "individual_course",
+      "course_number": "3",
+      "course_institution": "freeCodeCamp"
+    }
+  },
+  {
+    "content": "4. Hugging Face: Deep Reinforcement Learning Course\ncourse_difficulty: Intermediate\n\nLink: [https://huggingface.co/learn/deeprlcourse/en/unit0/introduction](https://huggingface.co/learn/deeprlcourse/en/unit0/introduction)\nSource: Hugging Face\nDescription:\nA technical machine learning curriculum dedicated to reinforcement learning, deep reinforcement learning, and agent-based learning systems. Covers the fundamentals of state-action modelling, reward-based learning, Q-learning, Deep Q-Networks (DQN), policy-gradient methods, actor-critic algorithms, multi-agent learning, and human-feedback–driven machine learning (RLHF). Hands-on implementation with TensorFlow or PyTorch strengthens understanding of machine learning model training, state representation, and reward optimization.\n\nRL fundamentals: states, actions, rewards, policies\nQlearning & Deep QNetworks\nPolicygradient & actorcritic algorithms\nMultiagent reinforcement learning\nRLHF & human preference optimisation\nReinforcement learning fundamentals\nDeep reinforcement learning algorithms\nQ-learning & DQN\nPolicy-gradient & actor-critic machine learning\nExploration strategies & reward engineering\nMulti-agent machine learning\nTensorFlow/PyTorch RL implementations\n",
+    "metadata": {
+      "chunk_id": "f1_course_recommentdation_txt_chunk_4",
+      "source_file": ".\\study materials\\1_course_recommentdation.txt",
+      "chunk_index": 4,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T18:30:32.593169Z",
+      "headings": [],
+      "links": [
+        "https://huggingface.co/learn/deeprlcourse/en/unit0/introduction](https://huggingface.co/learn/deeprlcourse/en/unit0/introduction"
+      ],
+      "markdown_links": [
+        {
+          "text": "https://huggingface.co/learn/deeprlcourse/en/unit0/introduction",
+          "url": "https://huggingface.co/learn/deeprlcourse/en/unit0/introduction"
+        }
+      ],
+      "course_titles": [
+        "Description"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [
+        "Hugging Face"
+      ],
+      "keywords": [
+        "Reinforcement Learning",
+        "Deep Reinforcement Learning",
+        "Q-learning",
+        "Deep Q-Networks",
+        "Policy-gradient methods",
+        "Actor-critic algorithms",
+        "Multi-agent learning",
+        "Human-feedback-driven learning",
+        "TensorFlow",
+        "PyTorch"
+      ],
+      "summary": "4. Hugging Face: Deep Reinforcement Learning Course\ncourse_difficulty: Intermediate\n\nLink: [https://huggingface.co/learn/deeprlcourse/en/unit0/introduction](https://huggingface.co/learn/deeprlcourse/en/unit0/introduction)\nSource: Hugging Face\nDescription:\nA technical machine learning curriculum dedi",
+      "word_count": 120,
+      "char_count": 1230,
+      "course_title": "Deep Reinforcement Learning Course\ncourse_difficulty: Intermediate\n\nLink: [https://huggingface.co/learn/deeprlcourse/en/unit0/introduction](https://huggingface.co/learn/deeprlcourse/en/unit0/introduction)\nSource: Hugging Face\nDescription:\nA technical machine learning curriculum dedicated to reinforcement learning, deep reinforcement learning, and agent-based learning systems. Covers the fundamentals of state-action modelling, reward-based learning, Q-learning, Deep Q-Networks (DQN), policy-gradient methods, actor-critic algorithms, multi-agent learning, and human-feedback–driven machine learning (RLHF). Hands-on implementation with TensorFlow or PyTorch strengthens understanding of machine learning model training, state representation, and reward optimization.\n\nRL fundamentals: states, actions, rewards, policies\nQlearning & Deep QNetworks\nPolicygradient & actorcritic algorithms\nMultiagent reinforcement learning\nRLHF & human preference optimisation\nReinforcement learning fundamentals\nDeep reinforcement learning algorithms\nQ-learning & DQN\nPolicy-gradient & actor-critic machine learning\nExploration strategies & reward engineering\nMulti-agent machine learning\nTensorFlow/PyTorch RL implementations",
+      "course_type": "individual_course",
+      "course_number": "4",
+      "course_institution": "Hugging Face"
+    }
+  },
+  {
+    "content": "5. Harvard University: Machine Learning for Building Models\ncourse_difficulty: Intermediate\n\nLink: [https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels](https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels)\nSource: Harvard University\nDescription:\nThis course teaches supervised learning, unsupervised learning, clustering, classification, regression, and dimensionality reduction, with a strong focus on applied machine learning workflows. Learners explore PCA, similarity-based recommendation systems, regularization techniques (ridge, lasso), cross-validation, and model tuning. Includes hands-on experiments with clustering-based unsupervised learning, classification-based supervised learning, and end-to-end machine learning pipeline design.\n\nSupervised learning: classification & regression techniques\nUnsupervised learning: clustering, similaritybased grouping, PCA\nCrossvalidation & evaluation methods\nRegularisation: ridge, lasso\nRecommendation systems using similarity metrics\nRegularization (L1, L2)\nCross-validation & model evaluation\nData preprocessing for machine learning\nModel selection & error analysis\n",
+    "metadata": {
+      "chunk_id": "f1_course_recommentdation_txt_chunk_5",
+      "source_file": ".\\study materials\\1_course_recommentdation.txt",
+      "chunk_index": 5,
+      "total_chunks": 5,
+      "timestamp": "2025-11-17T18:30:35.097811Z",
+      "headings": [],
+      "links": [
+        "https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels](https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels"
+      ],
+      "markdown_links": [
+        {
+          "text": "https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels",
+          "url": "https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels"
+        }
+      ],
+      "course_titles": [
+        "Description"
+      ],
+      "difficulty_levels": [
+        "Intermediate"
+      ],
+      "course_difficulty": "Intermediate",
+      "sources": [
+        "Harvard University"
+      ],
+      "keywords": [
+        "Machine Learning",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Clustering",
+        "Classification",
+        "Regression",
+        "PCA",
+        "Regularization",
+        "Cross-validation",
+        "Recommendation Systems"
+      ],
+      "summary": "5. Harvard University: Machine Learning for Building Models\ncourse_difficulty: Intermediate\n\nLink: [https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels](https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels)\nSource: Harvard University\nDescription:\nThis course te",
+      "word_count": 109,
+      "char_count": 1159,
+      "course_title": "Machine Learning for Building Models\ncourse_difficulty: Intermediate\n\nLink: [https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels](https://pll.harvard.edu/course/datasciencebuildingmachinelearningmodels)\nSource: Harvard University\nDescription:\nThis course teaches supervised learning, unsupervised learning, clustering, classification, regression, and dimensionality reduction, with a strong focus on applied machine learning workflows. Learners explore PCA, similarity-based recommendation systems, regularization techniques (ridge, lasso), cross-validation, and model tuning. Includes hands-on experiments with clustering-based unsupervised learning, classification-based supervised learning, and end-to-end machine learning pipeline design.\n\nSupervised learning: classification & regression techniques\nUnsupervised learning: clustering, similaritybased grouping, PCA\nCrossvalidation & evaluation methods\nRegularisation: ridge, lasso\nRecommendation systems using similarity metrics\nRegularization (L1, L2)\nCross-validation & model evaluation\nData preprocessing for machine learning\nModel selection & error analysis",
+      "course_type": "individual_course",
+      "course_number": "5",
+      "course_institution": "Harvard University"
+    }
+  }
+]

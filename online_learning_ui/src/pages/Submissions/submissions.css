@@ -1,0 +1,88 @@
+
+.submissions-page-wrapper {
+  background-color: #0f1e36;
+  min-height: 100vh;
+  width: 100%;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+
+.submissions-content-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .submissions-content-wrapper {
+    padding: 0 32px;
+  }
+}
+
+@media (min-width: 900px) {
+  .submissions-content-wrapper {
+    padding: 0 48px;
+  }
+}
+
+
+.submissions-title {
+  color: #ffffff;
+  font-weight: 800 !important;
+  margin-bottom: 32px !important;
+  text-align: center;
+  
+}
+
+
+.submissions-card-wrapper {
+  margin-bottom: 24px;
+}
+
+
+.submissions-pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+
+.submissions-pagination .MuiPaginationItem-root {
+  color: #ffffff !important;
+}
+
+.submissions-pagination .MuiPaginationItem-root.Mui-selected {
+  background-color: #ff4500 !important;
+  color: #ffffff !important;
+}
+
+
+.submissions-loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.submissions-spinner {
+  color: #60a5fa !important;
+}
+
+
+.submissions-error-text {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #ef4444;
+}
+
+.submissions-empty-text {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #9ca3af;
+}
